@@ -1,0 +1,2001 @@
+movie_id,title,genres
+1,Interstellar (2014),Adventure|Drama|Sci-Fi
+2,Inception (2010),Action|Adventure|Sci-Fi|Thriller
+3,The Dark Knight (2008),Action|Crime|Drama|Thriller
+4,The Matrix (1999),Action|Sci-Fi
+5,Titanic (1997),Drama|Romance
+6,The Notebook (2004),Drama|Romance
+7,Toy Story (1995),Animation|Adventure|Comedy|Family|Fantasy
+8,Finding Nemo (2003),Animation|Adventure|Comedy|Family
+9,Gladiator (2000),Action|Adventure|Drama
+10,La La Land (2016),Comedy|Drama|Music|Musical|Romance
+11,Arrival (2016),Drama|Mystery|Sci-Fi|Thriller
+12,The Avengers (2012),Action|Adventure|Sci-Fi
+13,Gravity (2013),Drama|Sci-Fi|Thriller
+14,1917 (2019),Drama|War
+15,The Wolf of Wall Street (2013),Biography|Crime|Drama
+16,Joker (2019),Crime|Drama|Thriller
+17,Man of Steel (2013),Action|Adventure|Sci-Fi
+18,World War Z (2013),Action|Adventure|Horror|Sci-Fi|Thriller
+19,Iron Man Three (2013),Action|Adventure|Sci-Fi
+20,Now You See Me (2013),Crime|Mystery|Thriller
+21,Gone Girl (2014),Drama|Mystery|Thriller
+22,Prisoners (2013),Crime|Drama|Mystery|Thriller
+23,Captain Phillips (2013),Biography|Drama|Thriller
+24,The Revenant (2015),Action|Adventure|Biography|Drama|Western
+25,The Imitation Game (2014),Biography|Drama|Thriller|War
+26,Mad Max: Fury Road (2015),Action|Adventure|Sci-Fi|Thriller
+27,The Great Gatsby (2013),Drama|Romance
+28,Star Trek Into Darkness (2013),Action|Adventure|Sci-Fi
+29,12 Years a Slave (2013),Biography|Drama|History
+30,Her (2013),Drama|Romance|Sci-Fi
+31,American Hustle (2013),Crime|Drama
+32,Whiplash (2014),Drama|Music
+33,Deadpool (2016),Action|Adventure|Comedy|Sci-Fi
+34,Gisaengchung (2019),Drama
+35,The Hunger Games: Catching Fire (2013),Action|Adventure|Sci-Fi|Thriller
+36,Oblivion (2013),Action|Adventure|Sci-Fi
+37,Dunkirk (2017),Action|Drama|History|Thriller|War
+38,The Grand Budapest Hotel (2014),Adventure|Comedy|Crime|Drama
+39,X-Men: Days of Future Past (2014),Action|Adventure|Sci-Fi|Thriller
+40,Rush (2013),Action|Biography|Drama|Sport
+41,Captain America: The Winter Soldier (2014),Action|Adventure|Sci-Fi|Thriller
+42,Hacksaw Ridge (2016),Biography|Drama|History|War
+43,Django Unchained (2012),Drama|Western
+44,The Hobbit: The Desolation of Smaug (2013),Adventure|Fantasy
+45,Dallas Buyers Club (2013),Biography|Drama
+46,Batman v Superman: Dawn of Justice (2016),Action|Adventure|Fantasy|Sci-Fi
+47,Guardians of the Galaxy (2014),Action|Adventure|Comedy|Sci-Fi
+48,The Conjuring (2013),Horror|Mystery|Thriller
+49,Pacific Rim (2013),Action|Adventure|Sci-Fi
+50,Thor: The Dark World (2013),Action|Adventure|Fantasy
+51,Once Upon a Time ...in Hollywood (2019),Comedy|Drama
+52,Elysium (2013),Action|Drama|Sci-Fi
+53,Suicide Squad (2016),Action|Adventure|Fantasy|Sci-Fi
+54,Star Wars: Episode VII - The Force Awakens (2015),Action|Adventure|Fantasy|Sci-Fi
+55,Edge of Tomorrow (2014),Action|Sci-Fi
+56,The Hateful Eight (2015),Crime|Drama|Mystery|Thriller|Western
+57,Silver Linings Playbook (2012),Comedy|Drama|Romance
+58,Birdman (2014),Comedy|Drama
+59,Kingsman: The Secret Service (2014),Action|Adventure|Comedy|Thriller
+60,Captain America: Civil War (2016),Action|Adventure|Sci-Fi
+61,Nightcrawler (2014),Crime|Drama|Thriller
+62,Avengers: Age of Ultron (2015),Action|Adventure|Sci-Fi
+63,Avengers: Endgame (2019),Action|Adventure|Fantasy|Sci-Fi
+64,Logan (2017),Action|Drama|Sci-Fi|Thriller
+65,Fury (2014),Action|Drama|War
+66,Godzilla (2014),Action|Adventure|Sci-Fi|Thriller
+67,Baby Driver (2017),Action|Crime|Drama|Music|Thriller
+68,The Wolverine (2013),Action|Adventure|Sci-Fi
+69,The Martian (2015),Adventure|Drama|Sci-Fi
+70,Doctor Strange (2016),Action|Adventure|Fantasy|Sci-Fi
+71,Ant-Man (2015),Action|Adventure|Comedy|Sci-Fi
+72,Room (2015),Drama|Thriller
+73,Avengers: Infinity War (2018),Action|Adventure|Sci-Fi
+74,American Sniper (2014),Action|Biography|Drama|War
+75,We're the Millers (2013),Comedy|Crime
+76,Olympus Has Fallen (2013),Action|Thriller
+77,Jurassic World (2015),Action|Adventure|Sci-Fi
+78,Knives Out (2019),Comedy|Crime|Drama|Mystery|Thriller
+79,Dawn of the Planet of the Apes (2014),Action|Adventure|Drama|Sci-Fi
+80,The Gentlemen (2019),Action|Crime
+81,The Theory of Everything (2014),Biography|Drama|Romance
+82,Fast & Furious 6 (2013),Action|Adventure|Thriller
+83,This Is the End (2013),Comedy|Fantasy
+84,The Amazing Spider-Man 2 (2014),Action|Adventure|Sci-Fi
+85,Get Out (2017),Horror|Mystery|Thriller
+86,Spotlight (2015),Crime|Drama
+87,Frozen (2013),Animation|Adventure|Comedy|Family|Fantasy|Musical
+88,Wonder Woman (2017),Action|Adventure|Fantasy|Sci-Fi|War
+89,Split (2016),Horror|Thriller
+90,Lucy (2014),Action|Sci-Fi|Thriller
+91,The Secret Life of Walter Mitty (2013),Adventure|Comedy|Drama|Fantasy|Romance
+92,Ford v Ferrari (2019),Action|Biography|Drama|Sport
+93,It (2017),Horror|Thriller
+94,Argo (2012),Biography|Drama|Thriller
+95,John Wick (2014),Action|Crime|Thriller
+96,"Three Billboards Outside Ebbing, Missouri (2017)",Crime|Drama
+97,The Shawshank Redemption (1994),Drama
+98,Manchester by the Sea (2016),Drama
+99,Black Panther (2018),Action|Adventure|Sci-Fi
+100,Spectre (2015),Action|Adventure|Thriller
+101,Spider-Man: Homecoming (2017),Action|Adventure|Sci-Fi
+102,Non-Stop (2014),Action|Mystery|Thriller
+103,Inside Out (2015),Animation|Adventure|Comedy|Drama|Family|Fantasy
+104,Sully (2016),Biography|Drama
+105,A Quiet Place (2018),Drama|Horror|Sci-Fi
+106,Boyhood (2014),Drama
+107,The Hangover Part III (2013),Adventure|Comedy|Crime
+108,The Fault in Our Stars (2014),Drama|Romance
+109,Despicable Me 2 (2013),Animation|Adventure|Comedy|Family|Fantasy|Sci-Fi
+110,Ex Machina (2014),Drama|Mystery|Sci-Fi|Thriller
+111,The Equalizer (2014),Action|Crime|Thriller
+112,Lone Survivor (2013),Action|Biography|Drama|War
+113,Green Book (2018),Biography|Comedy|Drama|Music
+114,Thor: Ragnarok (2017),Action|Adventure|Comedy|Fantasy|Sci-Fi
+115,The Place Beyond the Pines (2012),Crime|Drama|Thriller
+116,Bridge of Spies (2015),Drama|History|Thriller
+117,The Irishman (2019),Biography|Crime|Drama|History|Thriller
+118,Lion (2016),Biography|Drama
+119,The Big Short (2015),Biography|Comedy|Drama|History
+120,Fast &amp; Furious 7 (2015),Action|Crime|Thriller
+121,Guardians of the Galaxy Vol. 2 (2017),Action|Adventure|Comedy|Sci-Fi
+122,About Time (2013),Comedy|Drama|Fantasy|Romance|Sci-Fi
+123,Maleficent (2014),Action|Adventure|Family|Fantasy|Romance
+124,Rogue One (2016),Action|Adventure|Sci-Fi
+125,Creed (2015),Drama|Sport
+126,Mission: Impossible - Rogue Nation (2015),Action|Adventure|Thriller
+127,Divergent (2014),Action|Adventure|Mystery|Sci-Fi
+128,Sicario (2015),Action|Crime|Drama|Mystery|Thriller
+129,Marriage Story (2019),Comedy|Drama
+130,Zootopia (2016),Animation|Adventure|Comedy|Crime|Family|Mystery
+131,Deadpool 2 (2018),Action|Adventure|Comedy|Sci-Fi
+132,Bird Box (2018),Drama|Horror|Sci-Fi
+133,Se7en (1995),Crime|Drama|Mystery|Thriller
+134,Jojo Rabbit (2019),Comedy|Drama|War
+135,The Lego Movie (2014),Animation|Action|Adventure|Comedy|Family|Fantasy
+136,Spider-Man: Far from Home (2019),Action|Adventure|Comedy|Sci-Fi
+137,Life of Pi (2012),Adventure|Drama|Fantasy
+138,Southpaw (2015),Drama|Sport
+139,Nocturnal Animals (2016),Drama|Thriller
+140,Fantastic Beasts and Where to Find Them (2016),Adventure|Family|Fantasy
+141,Monsters University (2013),Animation|Adventure|Comedy|Family|Fantasy
+142,Captain Marvel (2019),Action|Adventure|Sci-Fi
+143,The Maze Runner (2014),Action|Mystery|Sci-Fi|Thriller
+144,Escape Plan (2013),Action|Crime|Mystery|Sci-Fi|Thriller
+145,Forrest Gump (1994),Drama|Romance
+146,White House Down (2013),Action|Drama|Thriller
+147,The Intouchables (2011),Biography|Comedy|Drama
+148,Venom (2018),Action|Sci-Fi|Thriller
+149,Oz the Great and Powerful (2013),Adventure|Family|Fantasy
+150,Uncut Gems (2019),Comedy|Crime|Drama|Mystery|Thriller
+151,Passengers (2016),Drama|Romance|Sci-Fi|Thriller
+152,X-Men: Apocalypse (2016),Action|Adventure|Sci-Fi
+153,Transformers: Age of Extinction (2014),Action|Adventure|Sci-Fi
+154,Noah (2014),Action|Adventure|Drama
+155,2 Guns (2013),Action|Comedy|Crime|Thriller
+156,Don't Breathe (2016),Crime|Horror|Thriller
+157,The Shape of Water (2017),Adventure|Drama|Fantasy|Romance|Thriller
+158,The Prestige (2006),Drama|Mystery|Sci-Fi|Thriller
+159,300: Rise of an Empire (2014),Action|Fantasy|War
+160,The Lone Ranger (2013),Action|Adventure|Western
+161,The Judge (2014),Crime|Drama
+162,RoboCop (2014),Action|Crime|Sci-Fi|Thriller
+163,The Accountant (2016),Action|Crime|Drama|Thriller
+164,12 Angry Men (1957),Crime|Drama
+165,Pulp Fiction (1994),Crime|Drama
+166,The Hobbit: The Battle of the Five Armies (2014),Adventure|Fantasy
+167,The Perks of Being a Wallflower (2012),Drama
+168,Big Hero 6 (2014),Animation|Action|Adventure|Comedy|Family|Sci-Fi
+169,The Interview (2014),Comedy
+170,Side Effects (2013),Crime|Drama|Mystery|Thriller
+171,Inglourious Basterds (2009),Adventure|Drama|War
+172,El Camino: A Breaking Bad Movie (2019),Action|Drama
+173,Bohemian Rhapsody (2018),Biography|Drama|Music
+174,Jack Reacher (2012),Action|Crime|Thriller
+175,Pain &amp; Gain (2013),Action|Comedy|Crime|Drama|Thriller
+176,The Departed (2006),Crime|Drama|Thriller
+177,Blue Jasmine (2013),Drama
+178,The Jungle Book (2016),Adventure|Drama|Family|Fantasy
+179,Contratiempo (2016),Crime|Mystery|Thriller
+180,John Wick: Chapter 2 (2017),Action|Crime|Thriller
+181,Coco (2017),Animation|Adventure|Comedy|Family|Fantasy|Music|Mystery
+182,The World's End (2013),Action|Comedy|Sci-Fi
+183,The Purge (2013),Horror|Thriller
+184,Chef (2014),Adventure|Comedy|Drama
+185,Kick-Ass 2 (2013),Action|Comedy|Crime
+186,10 Cloverfield Lane (2016),Drama|Horror|Mystery|Sci-Fi|Thriller
+187,Focus (2015),Comedy|Crime|Drama|Romance
+188,22 Jump Street (2014),Action|Comedy|Crime
+189,Fight Club (1999),Drama
+190,The Usual Suspects (1995),Crime|Mystery|Thriller
+191,Moonlight (2016),Drama
+192,The Man from U.N.C.L.E. (2015),Action|Adventure|Comedy
+193,Birds of Prey: And the Fantabulous Emancipation of One Harley Quinn (2020),Action|Adventure|Crime
+194,The Heat (2013),Action|Comedy|Crime
+195,The Nice Guys (2016),Action|Comedy|Crime|Mystery|Thriller
+196,Aquaman (2018),Action|Adventure|Fantasy|Sci-Fi
+197,Justice League (2017),Action|Adventure|Fantasy|Sci-Fi
+198,After Earth (2013),Action|Adventure|Sci-Fi
+199,The Hobbit: An Unexpected Journey (2012),Adventure|Family|Fantasy
+200,Neighbors (2014),Comedy
+201,Lady Bird (2017),Comedy|Drama
+202,The Greatest Showman (2017),Biography|Drama|Musical
+203,Mission: Impossible - Fallout (2018),Action|Adventure|Thriller
+204,Goodfellas (1990),Biography|Crime|Drama
+205,A Star Is Born (2018),Drama|Music|Romance
+206,Wind River (2017),Crime|Drama|Mystery|Thriller
+207,Flight (2012),Drama|Thriller
+208,Shutter Island (2010),Mystery|Thriller
+209,Hell or High Water (2016),Action|Crime|Drama|Thriller|Western
+210,The Internship (2013),Comedy
+211,Star Wars: Episode VIII - The Last Jedi (2017),Action|Adventure|Fantasy|Sci-Fi
+212,Mud (2012),Drama
+213,Jobs (2013),Biography|Drama
+214,Need for Speed (2014),Action|Crime|Thriller
+215,Jagten (2012),Drama
+216,Tenet (2020),Action|Drama|Thriller
+217,Kong: Skull Island (2017),Action|Adventure|Fantasy|Sci-Fi
+218,Don Jon (2013),Comedy|Drama|Romance
+219,Blade Runner 2049 (2017),Drama|Mystery|Sci-Fi|Thriller
+220,Zero Dark Thirty (2012),Drama|Thriller
+221,The Hitman's Bodyguard (2017),Action|Comedy|Thriller
+222,Steve Jobs (2015),Biography|Drama
+223,Bad Boys for Life (2020),Action|Comedy|Crime|Thriller
+224,The Godfather (1972),Crime|Drama
+225,Me Before You (2016),Drama|Romance
+226,Léon (1994),Action|Crime|Drama|Thriller
+227,Wonder (2017),Drama|Family
+228,Ant-Man and the Wasp (2018),Action|Adventure|Comedy|Sci-Fi
+229,Now You See Me 2 (2016),Action|Adventure|Comedy|Crime|Mystery|Thriller
+230,Saving Mr. Banks (2013),Biography|Comedy|Drama|Music
+231,Good Will Hunting (1997),Drama|Romance
+232,Transcendence (2014),Action|Drama|Sci-Fi|Thriller
+233,War for the Planet of the Apes (2017),Action|Adventure|Drama|Sci-Fi|Thriller
+234,The Silence of the Lambs (1991),Crime|Drama|Thriller
+235,Ready Player One (2018),Action|Adventure|Sci-Fi
+236,The Conjuring 2 (2016),Drama|Horror|Mystery|Thriller
+237,Evil Dead (2013),Fantasy|Horror|Thriller
+238,Begin Again (2013),Comedy|Drama|Music|Romance
+239,Ender&x27;s Game (2013),Action|Adventure|Fantasy|Sci-Fi
+240,Snowpiercer (2013),Action|Drama|Sci-Fi
+241,Life (2017),Horror|Sci-Fi|Thriller
+242,Jumanji: Welcome to the Jungle (2017),Action|Adventure|Comedy|Fantasy
+243,A Beautiful Mind (2001),Biography|Drama
+244,Spy (2015),Action|Comedy|Crime
+245,Terminator Genisys (2015),Action|Adventure|Sci-Fi
+246,Straight Outta Compton (2015),Biography|Drama|History|Music
+247,Spider-Man: Into the Spider-Verse (2018),Animation|Action|Adventure|Family|Sci-Fi
+248,Shazam! (2019),Action|Adventure|Comedy|Fantasy
+249,The Call (2013),Crime|Drama|Horror|Thriller
+250,G.I. Joe: Retaliation (2013),Action|Adventure|Sci-Fi|Thriller
+251,Memento (2000),Mystery|Thriller
+252,Trance (2013),Crime|Drama|Mystery|Thriller
+253,American Beauty (1999),Drama
+254,Hidden Figures (2016),Biography|Drama|History
+255,The Hunger Games (2012),Action|Adventure|Sci-Fi|Thriller
+256,Catch Me If You Can (2002),Biography|Crime|Drama
+257,Teenage Mutant Ninja Turtles (2014),Action|Adventure|Comedy|Sci-Fi
+258,No Country for Old Men (2007),Crime|Drama|Thriller
+259,The Pianist (2002),Biography|Drama|Music|War
+260,Inside Llewyn Davis (2013),Drama|Music
+261,Last Vegas (2013),Comedy|Drama
+262,Beauty and the Beast (2017),Family|Fantasy|Musical|Romance
+263,The Intern (2015),Comedy|Drama
+264,Gangster Squad (2013),Action|Crime|Drama|Thriller
+265,Brooklyn (2015),Drama|Romance
+266,Taxi Driver (1976),Crime|Drama
+267,Chappie (2015),Action|Crime|Drama|Sci-Fi|Thriller
+268,Unbroken (2014),Biography|Drama|Sport|War
+269,Taken 3 (2014),Action|Thriller
+270,The Dark Knight Rises (2012),Action|Thriller
+271,Mother! (2017),Drama|Horror|Mystery
+272,In the Heart of the Sea (2015),Action|Adventure|Biography|Drama|History|Thriller
+273,San Andreas (2015),Action|Adventure|Drama|Thriller
+274,The Fate of the Furious (2017),Action|Crime|Thriller
+275,Game Night (2018),Action|Comedy|Crime|Mystery
+276,Warm Bodies (2013),Comedy|Horror|Romance
+277,Jason Bourne (2016),Action|Thriller
+278,Reservoir Dogs (1992),Crime|Drama|Thriller
+279,One Flew Over the Cuckoo's Nest (1975),Drama
+280,War Dogs (2016),Comedy|Crime|Drama|War
+281,John Wick: Chapter 3 - Parabellum (2019),Action|Crime|Thriller
+282,Darkest Hour (2017),Biography|Drama|History|War
+283,Little Women (2019),Drama|Romance
+284,The Hunger Games: Mockingjay - Part 2 (2015),Action|Adventure|Sci-Fi|Thriller
+285,Toy Story 4 (2019),Animation|Adventure|Comedy|Family|Fantasy
+286,Allied (2016),Action|Drama|Romance|Thriller|War
+287,The Croods (2013),Animation|Action|Adventure|Comedy|Family|Fantasy
+288,Anchorman 2: The Legend Continues (2013),Comedy
+289,Pirates of the Caribbean: Dead Men Tell No Tales (2017),Action|Adventure|Fantasy
+290,Wreck-It Ralph (2012),Animation|Adventure|Comedy|Family|Fantasy
+291,Eternal Sunshine of the Spotless Mind (2004),Drama|Romance|Sci-Fi
+292,The Girl on the Train (2016),Crime|Drama|Mystery|Thriller
+293,Murder on the Orient Express (2017),Crime|Drama|Mystery
+294,The Book Thief (2013),Drama|War
+295,Nebraska (2013),Adventure|Comedy|Drama
+296,Drive (2011),Crime|Drama
+297,American History X (1998),Drama
+298,Riddick (2013),Action|Adventure|Sci-Fi|Thriller
+299,The Magnificent Seven (2016),Action|Adventure|Western
+300,Les Misérables (2012),Drama|History|Musical|Romance|War
+301,Us (2019),Horror|Thriller
+302,The Butler (2013),Biography|Drama
+303,Cloud Atlas (2012),Action|Drama|Mystery|Sci-Fi
+304,La migliore offerta (2013),Crime|Drama|Mystery|Romance
+305,47 Ronin (2013),Action|Adventure|Drama|Fantasy
+306,Foxcatcher (2014),Biography|Drama|Sport
+307,A Million Ways to Die in the West (2014),Comedy|Western
+308,Scent of a Woman (1992),Drama
+309,Vaiana (2016),Animation|Adventure|Comedy|Family|Fantasy|Musical
+310,Deepwater Horizon (2016),Action|Drama|History|Thriller
+311,Captain Fantastic (2016),Comedy|Drama
+312,Incendies (2010),Drama|Mystery|War
+313,Carrie (2013),Drama|Horror
+314,Lo imposible (2012),Drama|History|Thriller
+315,Still Alice (2014),Drama
+316,The Lobster (2015),Comedy|Drama|Romance|Sci-Fi|Thriller
+317,Alien: Covenant (2017),Horror|Sci-Fi|Thriller
+318,Thor (2011),Action|Adventure|Fantasy|Sci-Fi
+319,Zodiac (2007),Crime|Drama|Mystery|Thriller
+320,Insidious: Chapter 2 (2013),Horror|Mystery|Thriller
+321,Iron Man (2008),Action|Adventure|Sci-Fi
+322,"I, Tonya (2017)",Biography|Comedy|Drama|Sport
+323,The Way Way Back (2013),Comedy|Drama
+324,Philomena (2013),Biography|Comedy|Drama
+325,The Walk (2015),Adventure|Biography|Drama|Thriller
+326,Locke (2013),Drama
+327,Kingsman: The Golden Circle (2017),Action|Adventure|Comedy
+328,The Shining (1980),Drama|Horror
+329,Disconnect (2012),Drama|Thriller
+330,Finding Dory (2016),Animation|Adventure|Comedy|Family
+331,Saving Private Ryan (1998),Drama|War
+332,RED 2 (2013),Action|Comedy|Crime|Thriller
+333,The Green Mile (1999),Crime|Drama|Fantasy|Mystery
+334,Busanhaeng (2016),Action|Horror|Thriller
+335,Looper (2012),Action|Crime|Drama|Sci-Fi|Thriller
+336,There Will Be Blood (2007),Drama
+337,Aladdin (2019),Adventure|Comedy|Family|Fantasy|Musical|Romance
+338,Ocean's Eight (2018),Action|Comedy|Crime|Thriller
+339,How to Train Your Dragon 2 (2014),Animation|Action|Adventure|Comedy|Family|Fantasy
+340,The Gift (2015),Drama|Mystery|Thriller
+341,Kimi no na wa. (2016),Animation|Drama|Fantasy|Romance
+342,Jack Ryan: Shadow Recruit (2014),Action|Drama|Thriller
+343,The Age of Adaline (2015),Drama|Fantasy|Romance
+344,King Arthur: Legend of the Sword (2017),Action|Adventure|Drama|Fantasy
+345,Central Intelligence (2016),Action|Comedy|Crime
+346,Mama (2013),Horror|Thriller
+347,Skyfall (2012),Action|Adventure|Thriller
+348,End of Watch (2012),Action|Crime|Drama|Thriller
+349,American Psycho (2000),Crime|Drama
+350,Everest (2015),Action|Adventure|Biography|Drama|Thriller
+351,Warcraft (2016),Action|Adventure|Fantasy
+352,Warrior (2011),Drama|Sport
+353,Predestination (2014),Drama|Mystery|Sci-Fi|Thriller
+354,Annihilation (2018),Adventure|Drama|Horror|Mystery|Sci-Fi|Thriller
+355,London Has Fallen (2016),Action|Thriller
+356,Legend (2015),Biography|Crime|Drama|Thriller
+357,Captain America: The First Avenger (2011),Action|Adventure|Sci-Fi
+358,Ready or Not (2019),Horror|Mystery|Thriller
+359,Seven Psychopaths (2012),Comedy|Crime
+360,Snowden (2016),Biography|Drama|Thriller
+361,Requiem for a Dream (2000),Drama
+362,Identity Thief (2013),Adventure|Comedy|Crime|Drama
+363,Into the Wild (2007),Adventure|Biography|Drama
+364,Fences (2016),Drama
+365,The Danish Girl (2015),Biography|Drama|Romance
+366,The Hunger Games: Mockingjay - Part 1 (2014),Action|Adventure|Sci-Fi|Thriller
+367,The Invisible Man (2020),Horror|Sci-Fi|Thriller
+368,Joy (2015),Drama
+369,The Monuments Men (2014),Comedy|Drama|History|War
+370,Ted 2 (2015),Comedy
+371,American Made (2017),Action|Biography|Comedy|Crime
+372,Ad Astra (2019),Adventure|Drama|Mystery|Sci-Fi|Thriller
+373,The Legend of Tarzan (2016),Action|Adventure|Drama|Fantasy|Romance
+374,A Good Day to Die Hard (2013),Action|Thriller
+375,Insurgent (2015),Action|Adventure|Sci-Fi|Thriller
+376,Spring Breakers (2012),Comedy|Crime|Drama
+377,It Follows (2014),Horror|Mystery
+378,Star Trek Beyond (2016),Action|Adventure|Sci-Fi|Thriller
+379,Atomic Blonde (2017),Action|Mystery|Thriller
+380,Black Mass (2015),Biography|Crime|Drama
+381,The Shallows (2016),Drama|Horror|Thriller
+382,Cruella (2021),Comedy|Crime
+383,Jurassic World: Fallen Kingdom (2018),Action|Adventure|Sci-Fi
+384,The Curious Case of Benjamin Button (2008),Drama|Fantasy|Romance
+385,Schindler's List (1993),Biography|Drama|History
+386,Money Monster (2016),Crime|Drama|Thriller
+387,The Family (2013),Comedy|Crime|Thriller
+388,Enemy (2013),Mystery|Thriller
+389,Heat (1995),Crime|Drama|Thriller
+390,Assassin's Creed (2016),Action|Adventure|Sci-Fi
+391,First Man (2018),Biography|Drama|History
+392,Searching (2018),Drama|Mystery|Thriller
+393,Only God Forgives (2013),Crime|Drama
+394,Let's Be Cops (2014),Comedy|Crime
+395,The Drop (2014),Crime|Drama
+396,R.I.P.D. (2013),Action|Adventure|Comedy|Fantasy|Sci-Fi
+397,Grown Ups 2 (2013),Comedy
+398,Scarface (1983),Crime|Drama
+399,Sausage Party (2016),Animation|Adventure|Comedy|Fantasy
+400,The Founder (2016),Biography|Drama|History
+401,Dune: Part One (2021),Adventure|Drama|Sci-Fi
+402,Minions (2015),Animation|Adventure|Comedy|Family
+403,Jack the Giant Slayer (2013),Adventure|Fantasy
+404,Out of the Furnace (2013),Crime|Drama|Thriller
+405,Fargo (1996),Crime|Drama|Thriller
+406,Iron Man 2 (2010),Action|Adventure|Sci-Fi
+407,Call Me by Your Name (2017),Drama|Romance
+408,The Purge: Anarchy (2014),Action|Horror|Sci-Fi|Thriller
+409,Snatch (2000),Comedy|Crime
+410,The Big Lebowski (1998),Comedy|Crime
+411,The Lion King (2019),Animation|Adventure|Drama|Family|Musical
+412,The Counselor (2013),Crime|Drama|Thriller
+413,Incredibles 2 (2018),Animation|Action|Adventure|Family|Sci-Fi
+414,The Expendables 3 (2014),Action|Adventure|Thriller
+415,Stoker (2013),Drama|Thriller
+416,Bad Grandpa (2013),Comedy
+417,Star Wars (1977),Action|Adventure|Fantasy|Sci-Fi
+418,Gifted (2017),Drama
+419,The Truman Show (1998),Comedy|Drama|Sci-Fi
+420,Hansel &amp; Gretel: Witch Hunters (2013),Action|Fantasy|Horror
+421,Relatos salvajes (2014),Comedy|Drama|Thriller
+422,Before Midnight (2013),Drama|Romance
+423,Sen to Chihiro no kamikakushi (2001),Animation|Adventure|Family|Fantasy|Mystery
+424,Psycho (1960),Horror|Mystery|Thriller
+425,Batman Begins (2005),Action|Adventure
+426,The Mummy (2017),Action|Adventure|Fantasy|Thriller
+427,Fifty Shades of Grey (2015),Drama|Romance|Thriller
+428,Annabelle (2014),Horror|Mystery|Thriller
+429,Homefront (2013),Action|Thriller
+430,Lincoln (2012),Biography|Drama|History|War
+431,Hereditary (2018),Drama|Horror|Mystery|Thriller
+432,Independence Day: Resurgence (2016),Action|Adventure|Sci-Fi
+433,August: Osage County (2013),Drama
+434,The Disaster Artist (2017),Biography|Comedy|Drama
+435,V for Vendetta (2005),Action|Drama|Sci-Fi|Thriller
+436,Disney Project T (2015),Action|Adventure|Family|Fantasy|Mystery|Sci-Fi
+437,Glass (2019),Drama|Sci-Fi|Thriller
+438,Black Swan (2010),Drama|Thriller
+439,Carol (2015),Drama|Romance
+440,Maze Runner: The Scorch Trials (2015),Action|Sci-Fi|Thriller
+441,Concussion (2015),Biography|Drama|Sport
+442,Nerve (2016),Action|Adventure|Crime|Drama|Mystery|Thriller
+443,Ghost in the Shell (2017),Action|Drama|Sci-Fi|Thriller
+444,Exodus: Gods and Kings (2014),Action|Adventure|Drama|Fantasy
+445,The Lord of the Rings: The Fellowship of the Ring (2001),Adventure|Drama|Fantasy
+446,Solo: A Star Wars Story (2018),Action|Adventure|Fantasy|Sci-Fi
+447,Black Widow (2021),Action|Adventure|Sci-Fi
+448,Before Sunrise (1995),Drama|Romance
+449,Inferno (2016),Action|Adventure|Crime|Drama|Mystery|Thriller
+450,The King's Speech (2010),Biography|Drama|History
+451,A Walk Among the Tombstones (2014),Action|Crime|Drama|Thriller
+452,Oldeuboi (2003),Action|Drama|Mystery|Thriller
+453,Ghostbusters (2016),Action|Comedy|Fantasy|Sci-Fi
+454,Tomb Raider (2018),Action|Adventure|Fantasy|Thriller
+455,Bright (2017),Action|Crime|Fantasy|Thriller
+456,Hercules (2014),Action|Adventure|Fantasy
+457,BlacKkKlansman (2018),Biography|Crime|Drama
+458,Million Dollar Baby (2004),Drama|Sport
+459,Wild (2014),Adventure|Biography|Drama
+460,The Terminal (2004),Comedy|Drama|Romance
+461,Fast &amp; Furious Presents: Hobbs &amp; Shaw (2019),Action|Adventure
+462,L.A. Confidential (1997),Crime|Drama|Mystery|Thriller
+463,Dracula Untold (2014),Action|Drama|Fantasy|Horror|War
+464,The Post (2017),Biography|Drama|History|Thriller
+465,La vita è bella (1997),Comedy|Drama|Romance|War
+466,No Escape (2015),Action|Thriller
+467,Casino (1995),Crime|Drama
+468,Jupiter Ascending (2015),Action|Adventure|Sci-Fi
+469,Pompeii (2014),Action|Adventure|Drama|History|Romance
+470,Alita: Battle Angel (2019),Action|Adventure|Sci-Fi|Thriller
+471,Cast Away (2000),Adventure|Drama|Romance
+472,The Breakfast Club (1985),Comedy|Drama
+473,Fruitvale Station (2013),Biography|Drama|Romance
+474,Midnight in Paris (2011),Comedy|Fantasy|Romance
+475,Runner Runner (2013),Crime|Thriller
+476,The Amazing Spider-Man (2012),Action|Adventure|Sci-Fi
+477,Kill Bill: Vol. 1 (2003),Action|Crime|Thriller
+478,The Bling Ring (2013),Biography|Crime|Drama
+479,Demolition (2015),Comedy|Drama
+480,You&x27;re Next (2011),Action|Comedy|Horror|Thriller
+481,Prometheus (2012),Adventure|Mystery|Sci-Fi
+482,3 Days to Kill (2014),Action|Drama|Thriller
+483,Filth (2013),Comedy|Crime|Drama
+484,All Is Lost (2013),Action|Adventure|Drama
+485,Burnt (2015),Comedy|Drama
+486,Run All Night (2015),Action|Drama|Thriller
+487,The Lord of the Rings: The Return of the King (2003),Adventure|Drama|Fantasy
+488,Lawless (2012),Crime|Drama
+489,Into the Woods (2014),Adventure|Comedy|Drama|Fantasy|Musical
+490,The Master (2012),Drama
+491,Cinderella (2015),Drama|Family|Fantasy|Romance
+492,The Secret Life of Pets (2016),Animation|Adventure|Comedy|Family
+493,Papillon (2017),Adventure|Biography|Crime|Drama|Mystery|Thriller
+494,The Babadook (2014),Drama|Horror
+495,A Quiet Place Part II (2020),Drama|Horror|Sci-Fi|Thriller
+496,Phantom Thread (2017),Drama|Romance
+497,Sin City: A Dame to Kill For (2014),Crime|Thriller
+498,Moneyball (2011),Biography|Drama|Sport
+499,Limitless (2011),Mystery|Sci-Fi|Thriller
+500,The Godfather: Part II (1974),Crime|Drama
+501,The Sixth Sense (1999),Drama|Mystery|Thriller
+502,Dangal (2016),Action|Biography|Drama|Sport
+503,The Favourite (2018),Biography|Drama|History
+504,A Clockwork Orange (1971),Crime|Drama|Sci-Fi
+505,42 (2013),Biography|Drama|Sport
+506,Ted (2012),Comedy|Fantasy
+507,A Most Wanted Man (2014),Crime|Drama|Thriller
+508,Roma (2018),Drama
+509,Dredd (2012),Action|Crime|Sci-Fi
+510,The Last Stand (2013),Action|Thriller
+511,Gran Torino (2008),Drama
+512,What Happened to Monday (2017),Action|Crime|Drama|Mystery|Sci-Fi|Thriller
+513,Short Term 12 (2013),Drama
+514,It Chapter Two (2019),Horror
+515,Star Wars: Episode IX - The Rise of Skywalker (2019),Action|Adventure|Fantasy|Sci-Fi
+516,Hush (2016),Horror|Thriller
+517,Blade Runner (1982),Sci-Fi|Thriller
+518,Pitch Perfect (2012),Comedy|Music|Romance
+519,"Il buono, il brutto, il cattivo (1966)",Western
+520,Fantastic Four (2015),Action|Adventure|Drama|Sci-Fi
+521,Beasts of No Nation (2015),Drama|War
+522,Red Sparrow (2018),Action|Drama|Thriller
+523,The Mortal Instruments: City of Bones (2013),Action|Fantasy|Horror|Mystery|Romance
+524,Upgrade (2018),Action|Sci-Fi|Thriller
+525,Trumbo (2015),Biography|Drama
+526,Rise of the Planet of the Apes (2011),Action|Drama|Sci-Fi|Thriller
+527,Soul (2020),Animation|Adventure|Comedy|Family|Fantasy|Music
+528,Ride Along (2014),Action|Comedy|Crime
+529,Jack Reacher: Never Go Back (2016),Action|Thriller
+530,The Big Sick (2017),Comedy|Drama|Romance
+531,Parker (2013),Action|Crime|Thriller
+532,The Host (2013),Action|Adventure|Drama|Romance|Sci-Fi|Thriller
+533,The Help (2011),Drama
+534,Mystic River (2003),Crime|Drama|Mystery|Thriller
+535,Extraction (2020),Action|Drama
+536,Back to the Future (1985),Adventure|Comedy|Sci-Fi
+537,The Spectacular Now (2013),Comedy|Drama|Romance
+538,Sinister (2012),Horror|Mystery|Thriller
+539,Donnie Darko (2001),Drama|Sci-Fi|Thriller
+540,The Other Woman (2014),Comedy|Romance
+541,Lost in Translation (2003),Drama
+542,Amélie (2001),Comedy|Romance
+543,The Pursuit of Happyness (2006),Biography|Drama
+544,The Cabin in the Woods (2011),Comedy|Horror
+545,The Equalizer 2 (2018),Action|Crime|Thriller
+546,Be Somebody (2016),Comedy|Drama|Romance
+547,Selma (2014),Biography|Drama|History
+548,"Crazy, Stupid, Love. (2011)",Comedy|Drama|Romance
+549,21 Jump Street (2012),Action|Comedy|Crime
+550,The Meg (2018),Action|Horror|Sci-Fi|Thriller
+551,St. Vincent (2014),Comedy|Drama
+552,PK (2014),Comedy|Drama|Fantasy
+553,Blended (2014),Comedy|Romance
+554,Despicable Me (2010),Animation|Comedy|Family|Fantasy
+555,Just Mercy (2019),Drama
+556,The VVitch: A New-England Folktale (2015),Horror|Mystery
+557,A Ghost Story (2017),Drama|Fantasy|Romance
+558,Horrible Bosses 2 (2014),Comedy|Crime
+559,The Lord of the Rings: The Two Towers (2002),Adventure|Drama|Fantasy
+560,Molly's Game (2017),Biography|Crime|Drama
+561,Bad Times at the El Royale (2018),Crime|Drama|Mystery|Thriller
+562,Star Wars: Episode V - The Empire Strikes Back (1980),Action|Adventure|Fantasy|Sci-Fi
+563,Children of Men (2006),Drama|Sci-Fi|Thriller
+564,Blood Diamond (2006),Adventure|Drama|Thriller
+565,Fantastic Beasts: The Crimes of Grindelwald (2018),Adventure|Family|Fantasy
+566,Dumb and Dumber To (2014),Adventure|Comedy
+567,This Is 40 (2012),Comedy|Romance
+568,Logan Lucky (2017),Comedy|Crime|Drama
+569,Nobody (2021),Action|Crime|Drama
+570,La vie d'Adèle (2013),Drama|Romance
+571,Patriots Day (2016),Action|Crime|Drama|History|Thriller
+572,I Origins (2014),Drama|Romance|Sci-Fi
+573,It's a Wonderful Life (1946),Drama|Family|Fantasy
+574,Cidade de Deus (2002),Crime|Drama
+575,Big Eyes (2014),Biography|Crime|Drama|Romance
+576,Snitch (2013),Action|Drama|Thriller
+577,Zack Snyder's Justice League (2021),Action|Adventure|Fantasy|Sci-Fi
+578,Moonrise Kingdom (2012),Adventure|Comedy|Drama|Romance
+579,Rambo: Last Blood (2019),Action|Adventure|Thriller|Western
+580,The Lighthouse (2019),Drama|Fantasy|Horror|Mystery
+581,The Raid 2 (2014),Action|Crime|Thriller
+582,Going in Style (2017),Comedy|Crime
+583,Midsommar (2019),Drama|Horror|Mystery|Thriller
+584,El hoyo (2019),Horror|Sci-Fi|Thriller
+585,The Edge of Seventeen (2016),Comedy|Drama
+586,Annabelle: Creation (2017),Horror|Mystery|Thriller
+587,Delivery Man (2013),Comedy|Drama
+588,Training Day (2001),Crime|Drama|Thriller
+589,The Social Network (2010),Biography|Drama
+590,Creed II (2018),Drama|Sport
+591,Pan's Labyrinth (2006),Drama|Fantasy|War
+592,Get Hard (2015),Comedy|Crime
+593,The Florida Project (2017),Drama
+594,Crimson Peak (2015),Drama|Fantasy|Horror|Mystery|Romance|Thriller
+595,The Commuter (2018),Action|Mystery|Thriller
+596,The Water Diviner (2014),Drama|History|War
+597,Full Metal Jacket (1987),Drama|War
+598,The Father (2020),Drama
+599,Amadeus (1984),Biography|Drama|History|Music
+600,Source Code (2011),Action|Drama|Sci-Fi|Thriller
+601,Camp X-Ray (2014),Drama|War
+602,Star Trek (2009),Action|Adventure|Sci-Fi
+603,Rear Window (1954),Mystery|Thriller
+604,Dark Skies (2013),Horror|Sci-Fi|Thriller
+605,Taken 2 (2012),Action|Thriller
+606,Into the Storm (2014),Action|Adventure|Drama|Thriller
+607,The Purge: Election Year (2016),Action|Horror|Sci-Fi|Thriller
+608,Me and Earl and the Dying Girl (2015),Comedy|Drama|Romance
+609,No Time to Die (2021),Action|Adventure|Thriller
+610,Oculus (2013),Horror|Mystery
+611,Donnie Brasco (1997),Biography|Crime|Drama
+612,Baywatch (2017),Action|Comedy|Crime
+613,The Killing of a Sacred Deer (2017),Drama|Mystery|Thriller
+614,50/50 (2011),Comedy|Drama|Romance
+615,The Foreigner (2017),Action|Thriller
+616,Rampage (2018),Action|Adventure|Sci-Fi
+617,Broken City (2013),Crime|Drama|Thriller
+618,Kubo and the Two Strings (2016),Animation|Action|Adventure|Family|Fantasy
+619,Daddy's Home (2015),Comedy
+620,Atonement (2007),Drama|Mystery|Romance|War
+621,The Iceman (2012),Biography|Crime|Drama|Thriller
+622,Lights Out (2016),Drama|Horror|Mystery|Thriller
+623,The Town (2010),Crime|Drama|Thriller
+624,Unforgiven (1992),Drama|Western
+625,Miss Peregrine's Home for Peculiar Children (2016),Adventure|Drama|Fantasy|Thriller
+626,Braveheart (1995),Biography|Drama|History|War
+627,Eye in the Sky (2015),Drama|Thriller|War
+628,Under the Skin (2013),Drama|Horror|Sci-Fi|Thriller
+629,The Hangover (2009),Comedy
+630,Killing Them Softly (2012),Crime|Thriller
+631,Enough Said (2013),Comedy|Drama|Romance
+632,13 Hours (2016),Action|Drama|History|Thriller|War
+633,X: First Class (2011),Action|Adventure|Sci-Fi
+634,Ferris Bueller's Day Off (1986),Comedy
+635,Sing Street (2016),Comedy|Drama|Music|Romance
+636,The Lives of Others (2006),Drama|Thriller
+637,The Ballad of Buster Scruggs (2018),Comedy|Drama|Musical|Mystery|Romance|Western
+638,Gangs of New York (2002),Crime|Drama
+639,The Lego Batman Movie (2017),Animation|Action|Comedy|Family
+640,The Suicide Squad (2021),Action|Adventure|Comedy
+641,Trainwreck (2015),Comedy|Drama|Romance
+642,Pixels (2015),Action|Comedy|Sci-Fi
+643,The Incredible Burt Wonderstone (2013),Adventure|Comedy|Fantasy
+644,Okja (2017),Action|Adventure|Drama|Sci-Fi
+645,A Simple Favor (2018),Comedy|Crime|Drama|Mystery|Thriller
+646,"Hail, Caesar! (2016)",Comedy|Drama|Music|Mystery
+647,Stronger (2017),Biography|Drama
+648,Silence (2016),Adventure|Drama|History
+649,Jumanji: The Next Level (2019),Action|Adventure|Comedy|Fantasy
+650,Dead Man Down (2013),Action|Crime|Drama|Thriller
+651,Sing (2016),Animation|Comedy|Family|Musical
+652,Percy Jackson: Sea of Monsters (2013),Adventure|Family|Fantasy|Thriller
+653,Café Society (2016),Comedy|Drama|Romance
+654,Star Wars: Episode I - The Phantom Menace (1999),Action|Adventure|Fantasy|Sci-Fi
+655,El cuerpo (2012),Mystery|Thriller
+656,Skyscraper (2018),Action|Adventure|Thriller
+657,Vacation (2015),Adventure|Comedy
+658,Triple Frontier (2019),Action|Adventure|Crime|Drama|Thriller
+659,Terminator: Dark Fate (2019),Action|Adventure|Sci-Fi
+660,Capharnaüm (2018),Drama
+661,In Bruges (2008),Comedy|Crime|Drama|Thriller
+662,Star Wars: Episode VI - Return of the Jedi (1983),Action|Adventure|Fantasy|Sci-Fi
+663,Bad Moms (2016),Comedy
+664,Murder Mystery (2019),Action|Comedy|Mystery|Romance
+665,Blackfish (2013),Documentary|Drama
+666,Jackie (2016),Biography|Drama|History
+667,The Boss Baby (2017),Animation|Adventure|Comedy|Family|Fantasy
+668,The Girl with the Dragon Tattoo (2011),Crime|Drama|Mystery|Thriller
+669,Primal Fear (1996),Crime|Drama|Mystery|Thriller
+670,Doctor Sleep (2019),Horror
+671,Hitchcock (2012),Biography|Comedy|Drama|Romance
+672,Gemini Man (2019),Action|Drama|Sci-Fi|Thriller
+673,Trainspotting (1996),Drama
+674,Star Wars: Episode III - Revenge of the Sith (2005),Action|Adventure|Fantasy|Sci-Fi
+675,Why Him? (2016),Comedy
+676,"I, Frankenstein (2014)",Action|Fantasy|Horror|Sci-Fi|Thriller
+677,Epic (2013),Animation|Adventure|Family|Fantasy|Thriller
+678,Jodaeiye Nader az Simin (2011),Drama|Thriller
+679,The Fighter (2010),Biography|Drama|Sport
+680,Harry Potter and the Sorcerer's Stone (2001),Adventure|Family|Fantasy
+681,In the Name of the Father (1993),Biography|Drama
+682,The Guest (2014),Action|Crime|Horror|Mystery|Thriller
+683,Before Sunset (2004),Drama|Romance
+684,Detachment (2011),Drama
+685,The Great Wall (2016),Action|Adventure|Fantasy|Thriller
+686,Rain Man (1988),Drama
+687,The Kings of Summer (2013),Adventure|Comedy|Drama
+688,The Game (1997),Drama|Mystery|Thriller
+689,Transformers: The Last Knight (2017),Action|Adventure|Sci-Fi
+690,You Were Never Really Here (2017),Crime|Drama|Mystery|Thriller
+691,The Blind Side (2009),Biography|Drama|Sport
+692,The Dark Tower (2017),Action|Adventure|Fantasy|Horror|Sci-Fi|Western
+693,Pitch Perfect 2 (2015),Comedy|Music
+694,Zombieland: Double Tap (2019),Action|Comedy|Horror
+695,Safe Haven (2013),Drama|Romance|Thriller
+696,Five Feet Apart (2019),Drama|Romance
+697,Gone Baby Gone (2007),Crime|Drama|Mystery|Thriller
+698,La grande bellezza (2013),Drama
+699,Dead Poets Society (1989),Comedy|Drama
+700,T2 Trainspotting (2017),Drama
+701,Tag (2018),Comedy
+702,Kick-Ass (2010),Action|Comedy
+703,Anna (2019),Action|Thriller
+704,"Love, Rosie (2014)",Comedy|Romance
+705,Eddie the Eagle (2015),Biography|Comedy|Drama|Sport
+706,Zombieland (2009),Adventure|Comedy|Horror|Sci-Fi
+707,2001: A Space Odyssey (1968),Adventure|Sci-Fi
+708,The Mule (2018),Crime|Drama|Thriller
+709,The Two Popes (2019),Biography|Comedy|Drama
+710,Before I Go to Sleep (2014),Drama|Horror|Mystery|Thriller
+711,Collateral Beauty (2016),Drama|Romance
+712,Crawl (2019),Action|Adventure|Horror|Thriller
+713,The Giver (2014),Drama|Romance|Sci-Fi
+714,Grimsby (2016),Action|Adventure|Comedy|Crime|Thriller
+715,Harry Potter and the Deathly Hallows: Part 2 (2011),Adventure|Drama|Fantasy|Mystery
+716,Midway (2019),Action|Drama|History|War
+717,Death Note (2017),Adventure|Crime|Drama|Fantasy|Horror|Mystery|Thriller
+718,The Incredible Hulk (2008),Action|Adventure|Sci-Fi
+719,21 & Over (2013),Comedy
+720,The Machinist (2004),Drama|Thriller
+721,The Sting (1973),Comedy|Crime|Drama
+722,Law Abiding Citizen (2009),Action|Crime|Drama|Thriller
+723,Jurassic Park (1993),Adventure|Sci-Fi|Thriller
+724,The Finest Hours (2016),Action|Drama|History|Thriller
+725,Dark Phoenix (2019),Action|Adventure|Sci-Fi
+726,Widows (2018),Crime|Drama|Thriller
+727,127 Hours (2010),Adventure|Biography|Drama|Thriller
+728,Insidious (2010),Horror|Mystery|Thriller
+729,Moon (2009),Drama|Mystery|Sci-Fi
+730,Wrath of Man (2021),Action|Thriller
+731,Watchmen (2009),Action|Drama|Mystery|Sci-Fi
+732,The Good Dinosaur (2015),Animation|Adventure|Comedy|Drama|Family|Fantasy
+733,Vertigo (1958),Mystery|Romance|Thriller
+734,Casablanca (1942),Drama|Romance|War
+735,American Ultra (2015),Action|Comedy|Sci-Fi
+736,Pokémon: Detective Pikachu (2019),Action|Adventure|Comedy|Family|Mystery|Sci-Fi
+737,Kill Bill: Vol. 2 (2004),Action|Crime|Thriller
+738,Sonic the Hedgehog (2020),Action|Adventure|Family|Sci-Fi
+739,Sicario: Day of the Soldado (2018),Action|Crime|Drama|Thriller
+740,Contagion (2011),Action|Drama|Thriller
+741,If I Stay (2014),Drama|Fantasy|Music|Romance
+742,Star Wars: Episode II - Attack of the Clones (2002),Action|Adventure|Fantasy|Sci-Fi
+743,Halloween (2018),Horror|Thriller
+744,Bumblebee (2018),Action|Adventure|Sci-Fi
+745,Sex Tape (2014),Comedy|Romance
+746,Serbuan maut (2011),Action|Thriller
+747,Paddington (2014),Adventure|Comedy|Family|Fantasy
+748,Black Mirror: Bandersnatch (2018),Drama|Mystery|Sci-Fi|Thriller
+749,Dog Day Afternoon (1975),Biography|Crime|Drama|Thriller
+750,The Thin Red Line (1998),Drama|War
+751,A Monster Calls (2016),Animation|Drama|Fantasy
+752,The Light Between Oceans (2016),Drama|Romance
+753,The Gambler (2014),Crime|Drama|Thriller
+754,Shame (2011),Drama
+755,The Boy in the Striped Pyjamas (2008),Drama|War
+756,What We Do in the Shadows (2014),Comedy|Horror
+757,Who Am I - Kein System ist sicher (2014),Crime|Drama|Mystery|Sci-Fi|Thriller
+758,El secreto de sus ojos (2009),Drama|Mystery|Romance|Thriller
+759,Scary Stories to Tell in the Dark (2019),Horror|Mystery|Thriller
+760,The Boy (2016),Horror|Mystery|Thriller
+761,Hunt for the Wilderpeople (2016),Adventure|Comedy|Drama
+762,Starred Up (2013),Crime|Drama
+763,Good Time (2017),Crime|Drama|Thriller
+764,The Frozen Ground (2013),Crime|Drama|Mystery|Thriller
+765,The Nun (2018),Horror|Mystery|Thriller
+766,Shot Caller (2017),Crime|Drama|Thriller
+767,Dirty Grandpa (2016),Comedy
+768,The Bucket List (2007),Adventure|Comedy|Drama
+769,Frances Ha (2012),Comedy|Drama|Romance
+770,"Lock, Stock and Two Smoking Barrels (1998)",Comedy|Crime
+771,Mr. Nobody (2009),Drama|Fantasy|Romance|Sci-Fi
+772,Ocean's Eleven (2001),Crime|Thriller
+773,Salinui chueok (2003),Action|Crime|Drama|Mystery|Thriller
+774,Den of Thieves (2018),Action|Crime|Drama|Mystery|Thriller
+775,The King (2019),Biography|Drama|History|Romance|War
+776,Nymphomaniac: Vol. I (2013),Drama
+777,Fractured (2019),Thriller
+778,Klaus (2019),Animation|Adventure|Comedy|Family
+779,RED (2010),Action|Comedy|Crime|Thriller
+780,Hummingbird (2013),Action|Crime|Drama|Thriller
+781,Apocalypse Now (1979),Drama|War
+782,Horrible Bosses (2011),Comedy|Crime
+783,Behind the Candelabra (2013),Biography|Drama|Romance
+784,300 (2006),Action|Fantasy|War
+785,Terminator 2: Judgment Day (1991),Action|Sci-Fi
+786,Hauru no ugoku shiro (2004),Animation|Adventure|Family|Fantasy
+787,A Most Violent Year (2014),Crime|Drama|Thriller
+788,Revolutionary Road (2008),Drama|Romance
+789,Green Room (2015),Horror|Music|Thriller
+790,The Hundred-Foot Journey (2014),Comedy|Drama
+791,The Aviator (2004),Biography|Drama
+792,Neighbors 2: Sorority Rising (2016),Comedy
+793,The Wedding Ringer (2015),Comedy
+794,That Awkward Moment (2014),Comedy|Romance
+795,Angel Has Fallen (2019),Action
+796,Alien (1979),Horror|Sci-Fi
+797,Youth (2015),Comedy|Drama|Music|Romance
+798,In Time (2011),Action|Crime|Drama|Sci-Fi|Thriller
+799,Triple 9 (2016),Crime|Thriller
+800,Superbad (2007),Comedy
+801,Harry Potter and the Prisoner of Azkaban (2004),Adventure|Family|Fantasy|Mystery
+802,Unbreakable (2000),Drama|Mystery|Sci-Fi|Thriller
+803,Insomnia (2002),Drama|Mystery|Thriller
+804,Brave (2012),Animation|Adventure|Comedy|Family|Fantasy
+805,Only Lovers Left Alive (2013),Comedy|Drama|Fantasy|Horror|Romance
+806,Turbo (2013),Animation|Adventure|Comedy|Family|Sci-Fi|Sport
+807,Maze Runner: The Death Cure (2018),Action|Sci-Fi|Thriller
+808,Up (2009),Animation|Adventure|Comedy|Family
+809,The 5th Wave (2016),Action|Adventure|Drama|Fantasy|Sci-Fi|Thriller
+810,Oldboy (2013),Action|Drama|Mystery|Thriller
+811,Rise of the Guardians (2012),Animation|Action|Adventure|Comedy|Family|Fantasy
+812,Walk the Line (2005),Biography|Drama|Music|Romance
+813,Machete Kills (2013),Action|Crime|Sci-Fi|Thriller
+814,Alan Partridge: Alpha Papa (2013),Action|Comedy|Crime
+815,Harry Potter and the Chamber of Secrets (2002),Adventure|Family|Fantasy|Mystery
+816,The BFG (2016),Adventure|Family|Fantasy
+817,How to Train Your Dragon (2010),Animation|Action|Adventure|Family|Fantasy
+818,Hot Fuzz (2007),Action|Comedy|Mystery
+819,The Infiltrator (2016),Biography|Crime|Drama|Thriller
+820,Mulholland Dr. (2001),Drama|Mystery|Thriller
+821,Movie 43 (2013),Comedy
+822,Inside Man (2006),Crime|Drama|Mystery|Thriller
+823,Searching for Sugar Man (2012),Documentary|Biography|Music
+824,Der Untergang (2004),Biography|Drama|History|War
+825,Perfetti sconosciuti (2016),Comedy|Drama
+826,True Story (2015),Crime|Drama|Mystery|Thriller
+827,Forushande (2016),Drama|Thriller
+828,Due Date (2010),Adventure|Comedy
+829,Geostorm (2017),Action|Sci-Fi|Thriller
+830,Shaun of the Dead (2004),Comedy|Horror
+831,Paper Towns (2015),Comedy|Drama|Mystery|Romance
+832,Frank (2014),Comedy|Drama|Music
+833,Harry Potter and the Goblet of Fire (2005),Adventure|Family|Fantasy|Mystery
+834,The Visit (2015),Horror|Mystery|Thriller
+835,Grudge Match (2013),Comedy|Drama|Sport
+836,Hugo (2011),Adventure|Drama|Family|Fantasy|Mystery|Romance
+837,Stuck in Love. (2012),Comedy|Drama|Romance
+838,The Huntsman: Winter's War (2016),Action|Adventure|Drama|Fantasy
+839,Once Upon a Time in America (1984),Crime|Drama
+840,Swiss Army Man (2016),Adventure|Comedy|Drama|Fantasy|Romance
+841,Total Recall (2012),Action|Adventure|Mystery|Sci-Fi|Thriller
+842,Groundhog Day (1993),Comedy|Fantasy|Romance
+843,Sabotage (2014),Action|Crime|Drama|Thriller
+844,Jigsaw (2017),Crime|Horror|Mystery|Thriller
+845,Raging Bull (1980),Biography|Drama|Sport
+846,The Mountain Between Us (2017),Action|Adventure|Drama|Romance|Thriller
+847,A Hologram for the King (2016),Comedy|Drama|Romance
+848,X-Men Origins: Wolverine (2009),Action|Adventure|Sci-Fi|Thriller
+849,The Bourne Legacy (2012),Action|Adventure|Thriller
+850,Maleficent: Mistress of Evil (2019),Adventure|Family|Fantasy
+851,Little Miss Sunshine (2006),Comedy|Drama
+852,Nomadland (2020),Drama
+853,3 Idiots (2009),Comedy|Drama
+854,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964),Comedy
+855,American Gangster (2007),Biography|Crime|Drama|Thriller
+856,The Lincoln Lawyer (2011),Crime|Drama|Thriller
+857,The Rover (2014),Action|Crime|Drama|Sci-Fi|Thriller
+858,Beautiful Creatures (2013),Drama|Fantasy|Romance
+859,Vice (2018),Biography|Comedy|Drama
+860,The Inbetweeners 2 (2014),Comedy
+861,Hitman: Agent 47 (2015),Action|Adventure|Crime|Sci-Fi|Thriller
+862,Chronicle (2012),Drama|Sci-Fi|Thriller
+863,Entourage (2015),Comedy
+864,The Last Witch Hunter (2015),Action|Adventure|Fantasy
+865,Deliver Us from Evil (2014),Horror|Mystery|Thriller
+866,Hotaru no haka (1988),Animation|Drama|War
+867,Happy Death Day (2017),Horror|Mystery|Thriller
+868,Casino Royale (2006),Action|Adventure|Thriller
+869,Home (2015),Animation|Adventure|Comedy|Family|Fantasy|Sci-Fi
+870,Red Dawn (2012),Action|Sci-Fi|Thriller
+871,Escape Room (2019),Action|Adventure|Horror|Mystery|Thriller
+872,Changeling (2008),Biography|Crime|Drama|History|Mystery|Thriller
+873,Midnight Special (2016),Action|Drama|Mystery|Sci-Fi|Thriller
+874,Taken (2008),Action|Thriller
+875,Greyhound (2020),Action|Drama|History|War
+876,Night at the Museum: Secret of the Tomb (2014),Adventure|Comedy|Family|Fantasy
+877,Fracture (2007),Crime|Drama|Mystery|Thriller
+878,xXx: Return of Xander Cage (2017),Action|Adventure|Thriller
+879,Cinema Paradiso (1988),Drama
+880,All the Money in the World (2017),Biography|Crime|Drama|Mystery|Thriller
+881,The Hangover Part II (2011),Comedy|Mystery
+882,Twelve Monkeys (1995),Mystery|Sci-Fi|Thriller
+883,The Circle (2017),Drama|Sci-Fi|Thriller
+884,Despicable Me 3 (2017),Animation|Adventure|Comedy|Family|Fantasy|Sci-Fi
+885,Paterson (2016),Comedy|Drama|Romance
+886,Frozen II (2019),Animation|Adventure|Comedy|Family|Fantasy|Musical
+887,District 9 (2009),Action|Sci-Fi|Thriller
+888,Pirates of the Caribbean: The Curse of the Black Pearl (2003),Action|Adventure|Fantasy
+889,Public Enemies (2009),Biography|Crime|Drama
+890,Long Shot (2019),Comedy|Romance
+891,The East (2013),Adventure|Drama|Thriller
+892,Annie Hall (1977),Comedy|Romance
+893,Awakenings (1990),Biography|Drama
+894,Inherent Vice (2014),Comedy|Crime|Drama|Mystery|Romance
+895,6 Underground (2019),Action|Thriller
+896,Godzilla: King of the Monsters (2019),Action|Adventure|Fantasy|Sci-Fi
+897,Hotel Transylvania (2012),Animation|Comedy|Family|Fantasy|Horror
+898,The Dictator (2012),Comedy
+899,3:10 to Yuma (2007),Action|Crime|Drama|Western
+900,Blue Valentine (2010),Drama|Romance
+901,Isle of Dogs (2018),Animation|Adventure|Comedy|Drama|Fantasy|Sci-Fi
+902,Welcome to the Punch (2013),Action|Crime|Thriller
+903,X-Men (2000),Action|Adventure|Sci-Fi
+904,Jaws (1975),Adventure|Drama|Thriller
+905,As Good as It Gets (1997),Comedy|Drama|Romance
+906,Queen &amp; Slim (2019),Drama
+907,The Untouchables (1987),Crime|Drama|Thriller
+908,8 Mile (2002),Drama|Music
+909,The Words (2012),Drama|Mystery|Romance|Thriller
+910,Up in the Air (2009),Comedy|Drama|Romance
+911,'71 (2014),Action|Drama|Thriller|War
+912,Blood Father (2016),Action|Crime|Drama|Thriller
+913,Ride Along 2 (2016),Action|Comedy|Crime
+914,Mechanic: Resurrection (2016),Action|Adventure|Thriller
+915,Kung Fu Panda 3 (2016),Animation|Action|Adventure|Comedy|Family|Fantasy
+916,Chinatown (1974),Drama|Mystery|Thriller
+917,Self/less (2015),Action|Mystery|Sci-Fi|Thriller
+918,Cinderella Man (2005),Biography|Drama|Sport
+919,Teenage Mutant Ninja Turtles: Out of the Shadows (2016),Action|Adventure|Comedy|Sci-Fi
+920,Crazy Rich Asians (2018),Comedy|Romance
+921,Scott Pilgrim vs. the World (2010),Action|Comedy|Fantasy|Romance
+922,The Legend of Hercules (2014),Action|Adventure|Fantasy
+923,Dope (2015),Comedy|Crime|Drama
+924,Power Rangers (2017),Action|Adventure|Sci-Fi
+925,Mr. Holmes (2015),Drama|Mystery
+926,Blue Ruin (2013),Crime|Drama|Thriller
+927,Stand by Me (1986),Adventure|Drama
+928,Harry Potter and the Half-Blood Prince (2009),Adventure|Family|Fantasy|Mystery
+929,Cloudy with a Chance of Meatballs 2 (2013),Animation|Adventure|Comedy|Family|Fantasy|Sci-Fi
+930,Valerian and the City of a Thousand Planets (2017),Action|Adventure|Fantasy|Sci-Fi
+931,The Old Guard (2020),Action|Fantasy
+932,The Divergent Series: Allegiant (2016),Action|Adventure|Mystery|Sci-Fi|Thriller
+933,WALL·E (2008),Animation|Adventure|Family|Sci-Fi
+934,Point Break (2015),Action|Crime|Sport|Thriller
+935,Collateral (2004),Crime|Drama|Thriller
+936,Savages (2012),Crime|Drama|Thriller
+937,Die Hard (1988),Action|Thriller
+938,The 33 (2015),Biography|Drama|History
+939,Instant Family (2018),Comedy|Drama
+940,Dora and the Lost City of Gold (2019),Adventure|Family
+941,Resident Evil: The Final Chapter (2016),Action|Horror|Sci-Fi|Thriller
+942,The Neon Demon (2016),Horror|Thriller
+943,Unfriended (2014),Horror|Mystery|Thriller
+944,Insidious: Chapter 3 (2015),Horror|Mystery|Thriller
+945,The Terminator (1984),Action|Sci-Fi
+946,Easy A (2010),Comedy|Drama|Romance
+947,The Next Three Days (2010),Action|Crime|Drama|Romance|Thriller
+948,The Expendables 2 (2012),Action|Adventure|Thriller
+949,Tonari no Totoro (1988),Animation|Family|Fantasy
+950,The Last Full Measure (2019),Drama|War
+951,This Is Where I Leave You (2014),Comedy|Drama
+952,The Bourne Identity (2002),Action|Mystery|Thriller
+953,Loving Vincent (2017),Animation|Biography|Crime|Drama|Mystery
+954,Amour (2012),Drama|Romance
+955,To the Bone (2017),Drama
+956,Draft Day (2014),Drama|Sport
+957,Harry Potter and the Order of the Phoenix (2007),Adventure|Family|Fantasy|Mystery
+958,Jackie Brown (1997),Crime|Drama|Thriller
+959,Only the Brave (2017),Action|Biography|Drama
+960,Premium Rush (2012),Action|Crime|Thriller
+961,Hotel Mumbai (2018),Drama|History|Thriller
+962,Pride (2014),Biography|Comedy|Drama|History|Romance
+963,Coherence (2013),Horror|Mystery|Sci-Fi|Thriller
+964,I Care a Lot (2020),Comedy|Crime|Thriller
+965,Misery (1990),Drama|Thriller
+966,Man on Fire (2004),Action|Crime|Drama|Thriller
+967,Avatar (2009),Action|Adventure|Fantasy|Sci-Fi
+968,My Left Foot: The Story of Christy Brown (1989),Biography|Drama
+969,The Dressmaker (2015),Comedy|Drama
+970,Sherlock Holmes (2009),Action|Adventure|Crime|Mystery|Thriller
+971,Criminal (2016),Action|Crime|Drama|Mystery|Sci-Fi|Thriller
+972,Identity (2003),Mystery|Thriller
+973,Big Fish (2003),Adventure|Drama|Fantasy|Romance
+974,The Road (2009),Adventure|Drama
+975,The Lion King (1994),Animation|Adventure|Drama|Family|Musical
+976,The Grey (2011),Action|Adventure|Drama|Thriller
+977,What's Eating Gilbert Grape (1993),Drama
+978,Mile 22 (2018),Action|Adventure|Thriller
+979,Stand Up Guys (2012),Comedy|Crime|Thriller
+980,The Hurt Locker (2008),Drama|Thriller|War
+981,Kimetsu no Yaiba: Mugen Ressha-Hen (2020),Animation|Action|Adventure|Fantasy
+982,Calvary (2014),Drama
+983,Aliens (1986),Action|Adventure|Sci-Fi|Thriller
+984,Bajrangi Bhaijaan (2015),Action|Comedy|Drama
+985,Mononoke-hime (1997),Animation|Adventure|Fantasy
+986,Godzilla vs. Kong (2021),Action|Sci-Fi|Thriller
+987,Safety Not Guaranteed (2012),Comedy|Drama|Romance
+988,Rocketman (2019),Biography|Drama|Music|Musical
+989,The Railway Man (2013),Biography|Drama|Romance|War
+990,Labor Day (2013),Drama|Romance
+991,Yedinci Kogustaki Mucize (2019),Drama
+992,Scary Movie 5 (2013),Comedy
+993,Ruby Sparks (2012),Comedy|Drama|Fantasy|Romance
+994,Goosebumps (2015),Adventure|Comedy|Family|Fantasy|Horror
+995,Valkyrie (2008),Drama|History|Thriller|War
+996,A Few Good Men (1992),Drama|Thriller
+997,Eastern Promises (2007),Crime|Drama|Thriller
+998,Road to Perdition (2002),Crime|Drama|Thriller
+999,Gi-eok-ui bam (2017),Mystery|Thriller
+1000,The Lost City of Z (2016),Adventure|Biography|Drama|History
+1001,Kaze tachinu (2013),Animation|Biography|Drama|History|Romance|War
+1002,Colonia (2015),Drama|Romance|Thriller
+1003,Seeking a Friend for the End of the World (2012),Adventure|Comedy|Drama|Romance|Sci-Fi
+1004,Kidnap (2017),Crime|Drama|Thriller
+1005,Harry Potter and the Deathly Hallows: Part 1 (2010),Adventure|Fantasy|Mystery
+1006,Toy Story 3 (2010),Animation|Adventure|Comedy|Family|Fantasy
+1007,"Monsters, Inc. (2001)",Animation|Adventure|Comedy|Family|Fantasy
+1008,Raiders of the Lost Ark (1981),Action|Adventure
+1009,Robot &amp; Frank (2012),Comedy|Crime|Drama|Sci-Fi
+1010,Mandela: Long Walk to Freedom (2013),Biography|Drama|History
+1011,Downsizing (2017),Drama|Sci-Fi
+1012,The Godfather: Part III (1990),Crime|Drama
+1013,How to Be Single (2016),Comedy|Drama|Romance
+1014,Breakfast at Tiffany's (1961),Comedy|Drama|Romance
+1015,Angry Birds (2016),Animation|Action|Comedy|Family
+1016,American Assassin (2017),Action|Thriller
+1017,Venom: Let There Be Carnage (2021),Action|Sci-Fi|Thriller
+1018,Dark Shadows (2012),Comedy|Fantasy|Horror
+1019,Pride &amp; Prejudice (2005),Drama|Romance
+1020,Ralph Breaks the Internet (2018),Animation|Adventure|Comedy|Family|Fantasy
+1021,The Mist (2007),Horror|Sci-Fi
+1022,Child 44 (2015),Crime|Drama|History|Thriller
+1023,The Loft (2014),Mystery|Romance|Thriller
+1024,Woman in Gold (2015),Biography|Drama|History
+1025,Bombshell (2019),Biography|Drama
+1026,Margin Call (2011),Drama|Thriller
+1027,Drinking Buddies (2013),Comedy|Drama|Romance
+1028,Annabelle Comes Home (2019),Horror|Mystery|Thriller
+1029,Nymphomaniac: Vol. II (2013),Drama
+1030,True Grit (2010),Adventure|Drama|Western
+1031,Spenser Confidential (2020),Crime|Drama|Mystery|Thriller
+1032,Wadjda (2012),Comedy|Drama
+1033,Sin City (2005),Crime|Thriller
+1034,Sherlock Holmes: A Game of Shadows (2011),Action|Adventure|Crime|Mystery|Thriller
+1035,Project Almanac (2014),Drama|Mystery|Sci-Fi|Thriller
+1036,Slumdog Millionaire (2008),Drama|Romance
+1037,Amy (2015),Documentary|Biography|Music
+1038,Seven Pounds (2008),Drama|Romance
+1039,I Am Legend (2007),Drama|Sci-Fi|Thriller
+1040,Macbeth (2015),Drama|History|War
+1041,Mission: Impossible - Ghost Protocol (2011),Action|Adventure|Thriller
+1042,Ratatouille (2007),Animation|Adventure|Comedy|Drama|Family|Fantasy
+1043,Koe no katachi (2016),Animation|Drama|Romance
+1044,The Fundamentals of Caring (2016),Comedy|Drama
+1045,Bronson (2008),Action|Biography|Crime|Drama
+1046,The Descendants (2011),Comedy|Drama
+1047,"I, Daniel Blake (2016)",Drama
+1048,Magnolia (1999),Drama
+1049,Snow White and the Huntsman (2012),Action|Adventure|Drama|Fantasy
+1050,X2 (2003),Action|Adventure|Sci-Fi|Thriller
+1051,"Deux jours, une nuit (2014)",Drama
+1052,The Big Wedding (2013),Comedy|Drama|Romance
+1053,Irrational Man (2015),Comedy|Drama
+1054,De rouille et d'os (2012),Drama|Romance
+1055,Paranormal Activity: The Marked Ones (2014),Horror|Mystery|Thriller
+1056,The Cloverfield Paradox (2018),Drama|Horror|Mystery|Sci-Fi|Thriller
+1057,Anchorman: The Legend of Ron Burgundy (2004),Comedy
+1058,Bone Tomahawk (2015),Adventure|Drama|Horror|Western
+1059,12 Strong (2018),Action|Drama|History|War
+1060,X-Men: The Last Stand (2006),Action|Adventure|Sci-Fi|Thriller
+1061,Killing Season (2013),Action|Drama|Thriller
+1062,Richard Jewell (2019),Drama
+1063,Escape from Alcatraz (1979),Biography|Crime|Drama|Thriller
+1064,Perfume: The Story of a Murderer (2006),Crime|Drama
+1065,The Vow (2012),Drama|Romance
+1066,The November Man (2014),Action|Crime|Thriller
+1067,Judy (2019),Biography|Drama|History|Romance
+1068,The Little Things (2021),Crime|Drama|Thriller
+1069,The Guns of Navarone (1961),Action|Adventure|Drama|War
+1070,It Comes at Night (2017),Horror|Mystery
+1071,Man on a Ledge (2012),Action|Adventure|Crime|Thriller
+1072,Tully (2018),Comedy|Drama|Mystery
+1073,Crash (2004),Crime|Drama|Thriller
+1074,A Time to Kill (1996),Crime|Drama|Thriller
+1075,Ida (2013),Drama
+1076,Lovelace (2013),Biography|Drama
+1077,Pacific Rim: Uprising (2018),Action|Adventure|Sci-Fi
+1078,Before We Go (2014),Comedy|Drama|Romance
+1079,Hardcore Henry (2015),Action|Adventure|Sci-Fi|Thriller
+1080,Yesterday (2019),Comedy|Fantasy|Music|Musical|Romance
+1081,Anthropoid (2016),Biography|History|Thriller|War
+1082,Kill the Messenger (2014),Biography|Crime|Drama|Mystery|Thriller
+1083,Gerald's Game (2017),Drama|Horror|Thriller
+1084,The Autopsy of Jane Doe (2016),Horror|Mystery|Thriller
+1085,"As Above, So Below (2014)",Adventure|Horror|Mystery|Thriller
+1086,Elle (2016),Crime|Drama|Thriller
+1087,Gods of Egypt (2016),Action|Adventure|Fantasy
+1088,The Bourne Ultimatum (2007),Action|Mystery|Thriller
+1089,Battleship (2012),Action|Adventure|Sci-Fi|Thriller
+1090,Brightburn (2019),Horror|Sci-Fi
+1091,Sisters (2015),Comedy
+1092,The Death of Stalin (2017),Comedy|Drama|History|War
+1093,Countdown (2019),Horror|Thriller
+1094,Rio 2 (2014),Animation|Adventure|Comedy|Family|Musical
+1095,Paranoia (2013),Drama|Thriller
+1096,Detroit (2017),Crime|Drama|History|Thriller
+1097,Home Alone (1990),Comedy|Family
+1098,"Love, Simon (2018)",Comedy|Drama|Romance
+1099,Underwater (2020),Action|Drama|Horror|Mystery|Thriller
+1100,The Longest Ride (2015),Drama|Romance
+1101,Mr. Peabody &amp; Sherman (2014),Animation|Adventure|Comedy|Family|Sci-Fi
+1102,Mike and Dave Need Wedding Dates (2016),Adventure|Comedy|Romance
+1103,Men in Black: International (2019),Action|Comedy|Sci-Fi
+1104,Alice Through the Looking Glass (2016),Adventure|Family|Fantasy
+1105,The Ides of March (2011),Drama|Thriller
+1106,Philadelphia (1993),Drama
+1107,Anna Karenina (2012),Drama|Romance
+1108,Upside Down (2012),Drama|Fantasy|Romance|Sci-Fi
+1109,Poltergeist (2015),Horror|Thriller
+1110,Ah-ga-ssi (2016),Drama|Romance|Thriller
+1111,Magic in the Moonlight (2014),Comedy|Romance
+1112,"O Brother, Where Art Thou? (2000)",Adventure|Comedy|Crime|Music
+1113,Pawn Sacrifice (2014),Biography|Drama|Sport|Thriller
+1114,Mortdecai (2015),Action|Comedy|Crime|Mystery|Romance
+1115,One Day (2011),Drama|Romance
+1116,Hostiles (2017),Adventure|Drama|Western
+1117,Walk of Shame (2014),Comedy
+1118,Johnny English Strikes Again (2018),Action|Adventure|Comedy
+1119,Back to the Future Part II (1989),Adventure|Comedy|Sci-Fi
+1120,Million Dollar Arm (2014),Biography|Drama|Sport
+1121,Free Fire (2016),Action|Comedy|Crime|Thriller
+1122,Knock Knock (2015),Drama|Thriller
+1123,Victoria (2015),Crime|Drama|Romance|Thriller
+1124,Sound of Metal (2019),Drama|Music
+1125,The Watch (2012),Action|Comedy|Horror|Sci-Fi
+1126,Witness for the Prosecution (1957),Crime|Drama|Mystery|Thriller
+1127,The Devil's Advocate (1997),Drama|Mystery|Thriller
+1128,Free Guy (2021),Action|Comedy|Sci-Fi
+1129,Live by Night (2016),Action|Crime|Drama|Thriller
+1130,Adrift (2018),Action|Adventure|Biography|Drama|Romance|Thriller
+1131,The Highwaymen (2019),Biography|Crime|Drama|Mystery|Thriller
+1132,The Exorcist (1973),Horror
+1133,The Campaign (2012),Comedy
+1134,The Man from Earth (2007),Drama|Fantasy|Sci-Fi
+1135,Hachi: A Dog's Tale (2009),Drama|Family
+1136,The Last Samurai (2003),Action|Drama|War
+1137,Hours (2013),Drama|Thriller
+1138,Byzantium (2012),Drama|Fantasy|Horror|Thriller
+1139,Druk (2020),Comedy|Drama
+1140,Real Steel (2011),Action|Drama|Family|Sci-Fi|Sport
+1141,Durante la tormenta (2018),Drama|Romance|Thriller
+1142,Joe (2013),Crime|Drama
+1143,Zoolander 2 (2016),Comedy
+1144,Brick Mansions (2014),Action|Crime
+1145,The Illusionist (2006),Drama|Mystery|Romance|Thriller
+1146,Unknown (2011),Action|Mystery|Thriller
+1147,Rocky (1976),Drama|Sport
+1148,Brawl in Cell Block 99 (2017),Action|Crime|Drama
+1149,Blackhat (2015),Action|Crime|Thriller
+1150,Office Christmas Party (2016),Comedy
+1151,The Man Who Knew Infinity (2015),Biography|Drama
+1152,Tinker Tailor Soldier Spy (2011),Drama|Mystery|Thriller
+1153,Anomalisa (2015),Animation|Comedy|Drama|Romance
+1154,Secret in Their Eyes (2015),Crime|Drama|Mystery|Thriller
+1155,The Thing (1982),Horror|Mystery|Sci-Fi
+1156,Cold in July (2014),Crime|Thriller
+1157,Safe House (2012),Action|Adventure|Crime|Thriller
+1158,Tammy (2014),Comedy|Romance
+1159,Beautiful Boy (2018),Biography|Drama
+1160,Troy (2004),Drama|History
+1161,The Incredibles (2004),Animation|Action|Adventure|Family
+1162,Batman (1989),Action|Adventure
+1163,Exam (2009),Mystery|Thriller
+1164,Overlord (2018),Action|Adventure|Horror|Mystery|Sci-Fi|War
+1165,Child's Play (2019),Horror
+1166,Here Comes the Boom (2012),Action|Comedy|Sport
+1167,The Fifth Estate (2013),Biography|Drama|Thriller
+1168,A Cure for Wellness (2016),Drama|Fantasy|Horror|Mystery|Sci-Fi|Thriller
+1169,The Conjuring: The Devil Made Me Do It (2021),Horror|Mystery|Thriller
+1170,The Predator (2018),Action|Adventure|Sci-Fi|Thriller
+1171,Black Hawk Down (2001),Drama|History|War
+1172,Under sandet (2015),Drama|History|War
+1173,We Bought a Zoo (2011),Comedy|Drama|Family
+1174,Europa Report (2013),Drama|Mystery|Sci-Fi|Thriller
+1175,Jungle (2017),Action|Adventure|Biography|Drama|Thriller
+1176,The Devil All the Time (2020),Crime|Drama|Thriller
+1177,Pete's Dragon (2016),Action|Adventure|Comedy|Family|Fantasy
+1178,Le passé (2013),Drama|Mystery
+1179,The Bourne Supremacy (2004),Action|Mystery|Thriller
+1180,The King of Comedy (1982),Comedy|Crime|Drama|Thriller
+1181,Planes (2013),Animation|Adventure|Comedy|Family
+1182,En man som heter Ove (2015),Comedy|Drama|Romance
+1183,To Kill a Mockingbird (1962),Crime|Drama
+1184,Promising Young Woman (2020),Comedy|Crime|Drama|Thriller
+1185,The Upside (2017),Comedy|Drama
+1186,Minority Report (2002),Action|Crime|Mystery|Sci-Fi|Thriller
+1187,Pirates of the Caribbean: Dead Man's Chest (2006),Action|Adventure|Fantasy
+1188,The Cobbler (2014),Comedy|Drama|Fantasy
+1189,21 Bridges (2019),Action|Crime|Drama|Thriller
+1190,Mowgli (2018),Adventure|Drama|Fantasy
+1191,The Guilt Trip (2012),Comedy|Drama
+1192,Fist Fight (2017),Comedy
+1193,Friends with Benefits (2011),Comedy|Romance
+1194,Enemy at the Gates (2001),Drama|History|War
+1195,Men in Black 3 (2012),Action|Adventure|Comedy|Sci-Fi
+1196,The F Word (2013),Comedy|Romance
+1197,The Broken Circle Breakdown (2012),Drama|Music|Romance
+1198,Horns (2013),Crime|Drama|Fantasy|Horror|Mystery|Thriller
+1199,The Imposter (2012),Documentary|Biography|Crime
+1200,The Deer Hunter (1978),Drama|War
+1201,Battle of the Sexes (2017),Biography|Comedy|Drama|Sport
+1202,The Twilight Saga: Breaking Dawn - Part 2 (2012),Adventure|Drama|Fantasy|Romance
+1203,Gold (2016),Adventure|Drama|Thriller
+1204,We Need to Talk About Kevin (2011),Drama|Mystery|Thriller
+1205,Project X (2012),Comedy
+1206,Seventh Son (2014),Action|Adventure|Fantasy
+1207,Love Actually (2003),Comedy|Drama|Romance
+1208,The Way Back (2010),Adventure|Drama|History
+1209,Citizen Kane (1941),Drama|Mystery
+1210,The Apartment (1960),Comedy|Drama|Romance
+1211,Cake (2014),Drama
+1212,Burn After Reading (2008),Comedy|Crime|Drama|Thriller
+1213,Blow (2001),Biography|Crime|Drama
+1214,Almost Famous (2000),Adventure|Comedy|Drama|Music
+1215,Angels &amp; Demons (2009),Mystery|Thriller
+1216,The Beguiled (2017),Drama|Thriller
+1217,The Elephant Man (1980),Biography|Drama
+1218,Death Proof (2007),Action|Thriller
+1219,Quantum of Solace (2008),Action|Adventure|Thriller
+1220,28 Days Later... (2002),Drama|Horror|Sci-Fi|Thriller
+1221,Slow West (2015),Adventure|Western
+1222,Sunset Blvd. (1950),Drama|Film-Noir
+1223,RoboCop (1987),Action|Crime|Sci-Fi|Thriller
+1224,Batman: The Killing Joke (2016),Animation|Action|Crime|Drama|Sci-Fi|Thriller
+1225,Paths of Glory (1957),Drama|War
+1226,Bridget Jones's Baby (2016),Comedy|Drama|Romance
+1227,House at the End of the Street (2012),Drama|Horror|Thriller
+1228,La cara oculta (2011),Comedy|Drama|Mystery|Thriller
+1229,Super 8 (2011),Mystery|Sci-Fi|Thriller
+1230,Florence Foster Jenkins (2016),Biography|Comedy|Drama|Music
+1231,The Reader (2008),Drama|Romance
+1232,Body of Lies (2008),Action|Drama|Thriller
+1233,Gone with the Wind (1939),Drama|History|Romance|War
+1234,Curse of Chucky (2013),Horror|Thriller
+1235,The Night Before (2015),Adventure|Comedy|Fantasy
+1236,Winter's Bone (2010),Drama|Mystery
+1237,The Double (2013),Comedy|Drama|Mystery|Sci-Fi|Thriller
+1238,Polar (2019),Action|Crime|Drama|Thriller
+1239,Bad Words (2013),Comedy|Drama
+1240,The 40 Year Old Virgin (2005),Comedy|Romance
+1241,The Royal Tenenbaums (2001),Comedy|Drama
+1242,Shooter (2007),Action|Drama|Thriller
+1243,Fast Five (2011),Action|Adventure|Thriller
+1244,Cape Fear (1991),Crime|Thriller
+1245,Miss Sloane (2016),Drama|Thriller
+1246,Zimna wojna (2018),Drama|Music|Romance
+1247,Pirates of the Caribbean: On Stranger Tides (2011),Action|Adventure|Fantasy
+1248,Palm Springs (2020),Comedy|Romance
+1249,No se Aceptan Devoluciones (2013),Comedy|Drama
+1250,The Best of Me (2014),Drama|Romance
+1251,The Butterfly Effect (2004),Drama|Sci-Fi|Thriller
+1252,Penguins of Madagascar (2014),Animation|Adventure|Comedy|Family|Sci-Fi
+1253,Rope (1948),Crime|Drama|Mystery|Thriller
+1254,The Artist (2011),Comedy|Drama|Romance
+1255,The Adjustment Bureau (2011),Romance|Sci-Fi|Thriller
+1256,Ouija: Origin of Evil (2016),Drama|Horror|Mystery|Thriller
+1257,Bastille Day (2016),Action|Crime|Drama|Thriller
+1258,Being John Malkovich (1999),Comedy|Drama|Fantasy
+1259,The Spy Who Dumped Me (2018),Action|Adventure|Comedy
+1260,Once Upon a Time in the West (1968),Western
+1261,Pineapple Express (2008),Action|Comedy|Crime
+1262,The Devil Wears Prada (2006),Comedy|Drama
+1263,The Colony (2013),Action|Horror|Sci-Fi|Thriller
+1264,Some Like It Hot (1959),Comedy|Music|Romance
+1265,Boogie Nights (1997),Drama
+1266,Everybody Wants Some!! (2016),Comedy
+1267,"Girl, Interrupted (1999)",Biography|Drama
+1268,Singin' in the Rain (1952),Comedy|Musical|Romance
+1269,47 Meters Down (2017),Adventure|Drama|Horror|Thriller
+1270,The Da Vinci Code (2006),Mystery|Thriller
+1271,The First Purge (2018),Action|Horror|Sci-Fi|Thriller
+1272,Ghostbusters (1984),Action|Comedy|Fantasy
+1273,Omoide no Mânî (2014),Animation|Drama|Family|Mystery
+1274,Hunter Killer (2018),Action|Thriller
+1275,The Company You Keep (2012),Drama|Thriller
+1276,North by Northwest (1959),Adventure|Mystery|Thriller
+1277,Take Shelter (2011),Drama|Horror|Thriller
+1278,Ouija (2014),Horror|Mystery|Thriller
+1279,Killer Joe (2011),Crime|Drama|Thriller
+1280,Leviafan (2014),Crime|Drama
+1281,I Give It a Year (2013),Comedy|Romance
+1282,Fantastic Mr. Fox (2009),Animation|Adventure|Comedy|Crime|Drama|Family
+1283,The Woman in Black (2012),Drama|Fantasy|Horror|Thriller
+1284,Salt (2010),Action|Mystery|Thriller
+1285,Melancholia (2011),Drama|Sci-Fi
+1286,Extremely Loud &amp; Incredibly Close (2011),Adventure|Drama|Mystery
+1287,Onward (2020),Animation|Adventure|Comedy|Family|Fantasy
+1288,The Others (2001),Horror|Mystery|Thriller
+1289,Never Let Me Go (2010),Drama|Romance|Sci-Fi
+1290,The Belko Experiment (2016),Horror|Thriller
+1291,Cloverfield (2008),Action|Horror|Sci-Fi|Thriller
+1292,Pet Sematary (2019),Horror|Mystery|Thriller
+1293,Get the Gringo (2012),Action|Crime|Drama|Thriller
+1294,The Mauritanian (2021),Drama|Thriller
+1295,Army of the Dead (2021),Action|Crime|Horror|Sci-Fi|Thriller
+1296,Darbareye Elly (2009),Drama|Mystery|Thriller
+1297,Kon-Tiki (2012),Adventure|History
+1298,A Haunted House (2013),Comedy|Fantasy
+1299,Mommy (2014),Drama
+1300,Eyes Wide Shut (1999),Drama|Mystery|Thriller
+1301,Krampus (2015),Comedy|Fantasy|Horror
+1302,Free State of Jones (2016),Action|Biography|Drama|History|War
+1303,Notting Hill (1999),Comedy|Drama|Romance
+1304,Mission: Impossible (1996),Action|Adventure|Thriller
+1305,Dabba (2013),Drama|Romance
+1306,The Ritual (2017),Horror|Mystery|Thriller
+1307,Tangled (2010),Animation|Adventure|Comedy|Family|Fantasy|Musical|Romance
+1308,La piel que habito (2011),Drama|Horror|Thriller
+1309,Buried (2010),Drama|Mystery|Thriller
+1310,Aloha (2015),Comedy|Drama|Romance
+1311,La haine (1995),Crime|Drama
+1312,When Harry Met Sally... (1989),Comedy|Drama|Romance
+1313,Solace (2015),Crime|Drama|Mystery|Thriller
+1314,Suffragette (2015),Biography|Drama|History
+1315,Muppets Most Wanted (2014),Adventure|Comedy|Crime|Family|Musical|Mystery
+1316,Juno (2007),Comedy|Drama
+1317,What Maisie Knew (2012),Drama
+1318,Like a Boss (2020),Comedy
+1319,Trolls (2016),Animation|Adventure|Comedy|Family|Fantasy|Musical
+1320,Far from the Madding Crowd (2015),Drama|Romance
+1321,Getaway (2013),Action|Crime|Thriller
+1322,Sleepers (1996),Crime|Drama|Thriller
+1323,Carlito's Way (1993),Crime|Drama|Thriller
+1324,Mudbound (2017),Drama|War
+1325,The Man with the Iron Fists (2012),Action
+1326,The Fast and the Furious (2001),Action|Crime|Thriller
+1327,The Art of Racing in the Rain (2019),Comedy|Drama
+1328,Wild Card (2015),Action|Crime|Drama|Thriller
+1329,Dark Waters (2019),Biography|Drama|History
+1330,Daddy's Home 2 (2017),Comedy
+1331,The Proposal (2009),Comedy|Drama|Romance
+1332,Ang-ma-reul bo-at-da (2010),Action|Crime|Drama|Horror|Thriller
+1333,Shichinin no samurai (1954),Adventure|Drama
+1334,The Tree of Life (2011),Drama|Fantasy
+1335,Mulan (2020),Action|Adventure|Drama|Family
+1336,Grown Ups (2010),Comedy
+1337,Gattaca (1997),Drama|Sci-Fi|Thriller
+1338,Legends of the Fall (1994),Drama|Romance|War|Western
+1339,Per qualche dollaro in più (1965),Western
+1340,Fa yeung nin wah (2000),Drama|Romance
+1341,A Fall from Grace (2020),Thriller
+1342,Bridesmaids (2011),Comedy|Romance
+1343,Paul (2011),Adventure|Comedy|Sci-Fi
+1344,Love &amp; Other Drugs (2010),Comedy|Drama|Romance
+1345,Friends: The Reunion (2021),Comedy|Romance
+1346,The Book of Eli (2010),Action|Adventure|Drama|Thriller
+1347,Match Point (2005),Drama|Romance|Thriller
+1348,Last Christmas (2019),Comedy|Drama|Romance
+1349,Red Dragon (2002),Crime|Drama|Thriller
+1350,The Guilty (2021),Crime|Drama|Thriller
+1351,Theeb (2014),Adventure|Drama|Thriller
+1352,It's Kind of a Funny Story (2010),Comedy|Drama|Romance
+1353,10 Things I Hate About You (1999),Comedy|Drama|Romance
+1354,The Smurfs 2 (2013),Animation|Adventure|Comedy|Family|Fantasy
+1355,Babel (2006),Drama
+1356,True Romance (1993),Crime|Drama|Romance|Thriller
+1357,Apollo 13 (1995),Adventure|Drama|History
+1358,Yip Man (2008),Action|Biography|Drama|History
+1359,The Fountain (2006),Drama|Sci-Fi
+1360,The Wrestler (2008),Drama|Sport
+1361,Keeping Up with the Joneses (2016),Action|Comedy
+1362,Fifty Shades Darker (2017),Drama|Romance
+1363,Odd Thomas (2013),Comedy|Fantasy|Horror|Mystery|Romance|Thriller
+1364,The Sessions (2012),Biography|Comedy|Drama|Romance
+1365,Kramer vs. Kramer (1979),Drama
+1366,Texas Chainsaw 3D (2013),Horror|Thriller
+1367,Before I Fall (2017),Drama|Fantasy|Mystery
+1368,Brothers (2009),Drama|War
+1369,Les frères Sisters (2018),Adventure|Comedy|Crime|Drama|Western
+1370,Hodejegerne (2011),Action|Crime|Thriller
+1371,Beasts of the Southern Wild (2012),Adventure|Drama|Fantasy
+1372,Brokeback Mountain (2005),Drama|Romance
+1373,Monster (2003),Biography|Crime|Drama|Thriller
+1374,The Peanut Butter Falcon (2019),Adventure
+1375,Back to the Future Part III (1990),Adventure|Comedy|Sci-Fi|Western
+1376,Arbitrage (2012),Drama|Thriller
+1377,The Graduate (1967),Comedy|Drama|Romance
+1378,The Duff (2015),Comedy|Romance
+1379,A Beautiful Day in the Neighborhood (2019),Biography|Drama
+1380,Manbiki kazoku (2018),Crime|Drama
+1381,Fighting with My Family (2019),Biography|Comedy|Drama|Sport
+1382,The Book of Life (2014),Animation|Adventure|Comedy|Family|Fantasy|Musical|Romance
+1383,Cold Pursuit (2019),Action|Crime|Drama|Thriller
+1384,Paddington 2 (2017),Adventure|Comedy|Family|Fantasy
+1385,The Snowman (2017),Crime|Drama|Mystery|Thriller
+1386,Danny Collins (2015),Biography|Comedy|Drama|Music
+1387,Abraham Lincoln: Vampire Hunter (2012),Action|Fantasy|Horror|Western
+1388,Rosemary's Baby (1968),Drama|Horror
+1389,Serpico (1973),Biography|Crime|Drama|Thriller
+1390,Mary Poppins Returns (2018),Comedy|Family|Fantasy|Musical
+1391,Per un pugno di dollari (1964),Western
+1392,Independence Day (1996),Action|Adventure|Sci-Fi
+1393,In a World... (2013),Comedy
+1394,Bullet to the Head (2012),Action|Crime|Thriller
+1395,Trois couleurs: Bleu (1993),Drama|Music|Mystery|Romance
+1396,Hotel Transylvania 2 (2015),Animation|Comedy|Family|Fantasy|Horror
+1397,Hitman's Wife's Bodyguard (2021),Action|Comedy|Crime|Thriller
+1398,Yes Man (2008),Comedy|Romance
+1399,The Professor and the Madman (2019),Biography|Drama|Mystery|Thriller
+1400,Falling Down (1993),Crime|Drama|Thriller
+1401,Luca (2021),Animation|Adventure|Comedy|Family|Fantasy
+1402,Toy Story 2 (1999),Animation|Adventure|Comedy|Family|Fantasy
+1403,I'm Thinking of Ending Things (2020),Drama|Horror|Thriller
+1404,The Trial of the Chicago 7 (2020),Drama|History|Thriller
+1405,This Means War (2012),Action|Comedy|Romance
+1406,Shams al-Maaref (2020),Comedy
+1407,Orphan (2009),Horror|Mystery|Thriller
+1408,Hunger (2008),Biography|Drama
+1409,Det sjunde inseglet (1957),Drama|Fantasy
+1410,Dark Places (2015),Action|Drama|Mystery|Thriller
+1411,I Am Sam (2001),Drama
+1412,"Extremely Wicked, Shockingly Evil and Vile (2019)",Biography|Crime|Drama|Thriller
+1413,John Carter (2012),Action|Adventure|Sci-Fi
+1414,Once (2007),Drama|Music|Romance
+1415,Christopher Robin (2018),Animation|Adventure|Comedy|Drama|Family|Fantasy
+1416,News of the World (2020),Action|Adventure|Drama|Western
+1417,Liar Liar (1997),Comedy|Fantasy
+1418,Bad Boys (1995),Action|Comedy|Crime|Thriller
+1419,Office Space (1999),Comedy
+1420,Stuber (2019),Action|Comedy
+1421,Promised Land (2012),Drama
+1422,Magic Mike (2012),Comedy|Drama
+1423,Mortal Kombat (2021),Action|Adventure|Fantasy|Sci-Fi|Thriller
+1424,Personal Shopper (2016),Drama|Horror|Mystery|Thriller
+1425,Hotel Rwanda (2004),Biography|Drama|History|War
+1426,Meet Joe Black (1998),Drama|Fantasy|Romance
+1427,The Boxtrolls (2014),Animation|Adventure|Comedy|Family|Fantasy
+1428,Mustang (2015),Drama
+1429,Charlie's Angels (2019),Action|Adventure|Comedy
+1430,The Talented Mr. Ripley (1999),Crime|Drama|Thriller
+1431,Saw (2004),Crime|Horror|Mystery|Thriller
+1432,Wish I Was Here (2014),Comedy|Drama
+1433,The Assassination of Jesse James by the Coward Robert Ford (2007),Biography|Crime|Drama|History|Western
+1434,First Reformed (2017),Drama|Mystery|Thriller
+1435,Unstoppable (2010),Action|Thriller
+1436,Colossal (2016),Comedy|Drama|Fantasy|Sci-Fi|Thriller
+1437,Red Notice (2021),Action|Comedy|Crime
+1438,Carnage (2011),Comedy|Drama
+1439,Mad Max (1979),Action|Adventure|Sci-Fi|Thriller
+1440,Booksmart (2019),Comedy
+1441,Dial M for Murder (1954),Crime|Thriller
+1442,Platoon (1986),Drama|War
+1443,Storks (2016),Animation|Adventure|Comedy|Family|Fantasy
+1444,Trouble with the Curve (2012),Drama|Sport
+1445,Top Gun (1986),Action|Drama
+1446,Diana (2013),Biography|Drama|Romance
+1447,Raya and the Last Dragon (2021),Animation|Action|Adventure|Comedy|Family|Fantasy
+1448,Ocean's Twelve (2004),Crime|Thriller
+1449,Edward Scissorhands (1990),Drama|Fantasy|Romance
+1450,Lars and the Real Girl (2007),Comedy|Drama|Romance
+1451,Barry Lyndon (1975),Adventure|Drama|History|War
+1452,Veronica Mars (2014),Crime|Drama|Mystery|Thriller
+1453,The Invitation (2015),Drama|Horror|Mystery|Thriller
+1454,Dumb and Dumber (1994),Comedy
+1455,The Kitchen (2019),Action|Crime|Drama
+1456,The Darjeeling Limited (2007),Adventure|Comedy|Drama
+1457,Manhattan (1979),Comedy|Drama|Romance
+1458,Sweeney Todd: The Demon Barber of Fleet Street (2007),Drama|Horror|Musical|Thriller
+1459,The Expendables (2010),Action|Adventure|Thriller
+1460,The Life of David Gale (2003),Crime|Drama|Thriller
+1461,The Goonies (1985),Adventure|Comedy|Family
+1462,Transformers (2007),Action|Adventure|Sci-Fi
+1463,Contact (1997),Drama|Mystery|Sci-Fi|Thriller
+1464,Imperium (2016),Crime|Drama|Thriller
+1465,Sleepless (2017),Action|Crime|Thriller
+1466,The Girl with All the Gifts (2016),Drama|Horror|Sci-Fi|Thriller
+1467,The Lucky One (2012),Drama|Romance
+1468,Fathers &amp; Daughters (2015),Drama
+1469,Hot Pursuit (2015),Action|Comedy|Crime
+1470,45 Years (2015),Drama|Romance
+1471,While We're Young (2014),Comedy|Drama|Mystery
+1472,The Space Between Us (2017),Adventure|Drama|Romance|Sci-Fi
+1473,The Square (2017),Comedy|Drama
+1474,20th Century Women (2016),Comedy|Drama
+1475,Indiana Jones and the Temple of Doom (1984),Action|Adventure
+1476,Jersey Boys (2014),Biography|Drama|Music|Musical
+1477,1922 (2017),Crime|Drama|Horror|Mystery|Thriller
+1478,Spider-Man (2002),Action|Adventure|Sci-Fi
+1479,Citizenfour (2014),Documentary|Biography|Thriller
+1480,Bølgen (2015),Action|Drama|Thriller
+1481,Motherless Brooklyn (2019),Crime|Drama
+1482,Amores perros (2000),Drama|Thriller
+1483,Outlaw King (2018),Action|Biography|Drama|History|War
+1484,F9 (2021),Action|Adventure|Crime|Thriller
+1485,Pirates of the Caribbean: At World's End (2007),Action|Adventure|Fantasy
+1486,Senna (2010),Documentary|Biography|Sport
+1487,Capote (2005),Biography|Crime|Drama|History
+1488,The Skeleton Twins (2014),Comedy|Drama|Romance
+1489,Black Sea (2014),Adventure|Drama|Thriller
+1490,The Other Guys (2010),Action|Comedy|Crime
+1491,From Dusk Till Dawn (1996),Action|Crime|Horror
+1492,Underworld: Blood Wars (2016),Action|Adventure|Fantasy|Horror
+1493,Death Wish (2018),Action|Crime|Drama|Thriller
+1494,Another Earth (2011),Drama|Romance|Sci-Fi
+1495,Halloween (1978),Horror|Thriller
+1496,Dumbo (2019),Adventure|Family|Fantasy
+1497,Blockers (2018),Comedy
+1498,Maniac (2012),Horror|Thriller
+1499,Pan (2015),Adventure|Comedy|Family|Fantasy
+1500,Closer (2004),Drama|Romance
+1501,Blair Witch (2016),Horror|Mystery|Thriller
+1502,Le Petit Prince (2015),Animation|Adventure|Drama|Family|Fantasy
+1503,To All the Boys I've Loved Before (2018),Drama|Romance
+1504,Cargo (2017),Drama|Horror|Sci-Fi|Thriller
+1505,Isn't It Romantic (2019),Comedy|Fantasy|Romance
+1506,The Italian Job (2003),Action|Crime|Thriller
+1507,The Best Exotic Marigold Hotel (2011),Comedy|Drama|Romance
+1508,The Signal (2014),Drama|Mystery|Sci-Fi|Thriller
+1509,The Tomorrow War (2021),Action|Adventure|Sci-Fi|Thriller
+1510,The Boss (2016),Comedy
+1511,Tracks (2013),Adventure|Biography|Drama
+1512,Hellboy (2019),Action|Adventure|Fantasy|Horror|Sci-Fi
+1513,Toni Erdmann (2016),Comedy|Drama
+1514,The Last of the Mohicans (1992),Action|Adventure|Drama|Romance|War
+1515,Stranger Than Fiction (2006),Comedy|Drama|Fantasy|Romance
+1516,Celda 211 (2009),Action|Crime|Drama|Thriller
+1517,Transformers: Dark of the Moon (2011),Action|Adventure|Sci-Fi
+1518,A Long Way Down (2014),Comedy|Drama
+1519,Kis Uykusu (2014),Drama
+1520,To Rome with Love (2012),Comedy|Music|Romance
+1521,Winter's Tale (2014),Drama|Fantasy|Mystery|Romance
+1522,Tropic Thunder (2008),Action|Adventure|Comedy|War
+1523,The Babysitter (2017),Comedy|Horror
+1524,Kill Your Darlings (2013),Biography|Drama|Romance|Thriller
+1525,Lawrence of Arabia (1962),Adventure|Biography|Drama|History|War
+1526,The Siege of Jadotville (2016),Action|Biography|Drama|Thriller|War
+1527,Indiana Jones and the Last Crusade (1989),Action|Adventure
+1528,John Q (2002),Crime|Drama|Thriller
+1529,Closed Circuit (2013),Crime|Drama|Mystery|Thriller
+1530,Maps to the Stars (2014),Comedy|Drama
+1531,Eighth Grade (2018),Comedy|Drama
+1532,Mamma Mia! Here We Go Again (2018),Comedy|Musical|Romance
+1533,Layer Cake (2004),Action|Crime|Drama|Thriller
+1534,Killerman (2019),Action|Crime|Drama|Mystery|Thriller
+1535,The Way Back (2020),Drama|Sport
+1536,Chernobyl Diaries (2012),Horror|Mystery|Thriller
+1537,Midnight Run (1988),Action|Comedy|Crime|Thriller
+1538,Portrait de la jeune fille en feu (2019),Drama|History
+1539,Apocalypto (2006),Action|Adventure|Drama|Thriller
+1540,Blue Velvet (1986),Drama|Mystery|Thriller
+1541,Ladri di biciclette (1948),Drama
+1542,Airplane! (1980),Comedy
+1543,Velvet Buzzsaw (2019),Horror|Mystery|Thriller
+1544,Mr. &amp; Mrs. Smith (2005),Action|Comedy|Crime|Thriller
+1545,The Paperboy (2012),Crime|Drama|Mystery|Thriller
+1546,Rings (2017),Drama|Horror|Mystery|Romance|Thriller
+1547,Equilibrium (2002),Action|Drama|Sci-Fi|Thriller
+1548,To the Wonder (2012),Drama|Romance
+1549,Jerry Maguire (1996),Comedy|Drama|Romance|Sport
+1550,The Immigrant (2013),Drama|Romance
+1551,Green Lantern (2011),Action|Adventure|Sci-Fi
+1552,Step up 5 (2014),Drama|Music|Romance
+1553,Jungle Cruise (2021),Action|Adventure|Comedy
+1554,Los amantes pasajeros (2013),Comedy
+1555,Love &amp; Mercy (2014),Biography|Drama|Music
+1556,Hancock (2008),Action|Drama|Fantasy
+1557,Masterminds (2016),Action|Biography|Comedy|Crime
+1558,The Peanuts Movie (2015),Animation|Adventure|Comedy|Drama|Family
+1559,The Hurricane (1999),Biography|Drama|Sport
+1560,The Farewell (2019),Comedy|Drama
+1561,Persona (1966),Drama|Thriller
+1562,Cars 3 (2017),Animation|Adventure|Comedy|Family|Sport
+1563,Keanu (2016),Action|Comedy|Crime
+1564,21 Grams (2003),Crime|Drama|Thriller
+1565,Spider-Man 2 (2004),Action|Adventure|Sci-Fi
+1566,Last Knights (2015),Action|Adventure|Drama
+1567,The Holiday (2006),Comedy|Romance
+1568,Survivor (2015),Action|Crime|Thriller
+1569,The Gunman (2015),Action|Crime|Drama|Mystery|Thriller
+1570,Mortal Engines (2018),Action|Adventure|Fantasy|Sci-Fi|Thriller
+1571,Brimstone (2016),Drama|Mystery|Thriller|Western
+1572,The Possession (2012),Horror|Mystery|Thriller
+1573,Hector and the Search for Happiness (2014),Adventure|Comedy|Drama
+1574,The Princess Bride (1987),Adventure|Family|Fantasy|Romance
+1575,V/H/S/2 (2013),Horror|Thriller
+1576,Sightseers (2012),Adventure|Comedy|Crime|Horror|Romance
+1577,Sideways (2004),Comedy|Drama|Romance
+1578,Night on Earth (1991),Comedy|Drama
+1579,Hustlers (2019),Comedy|Crime|Drama|Thriller
+1580,Saul fia (2015),Drama|War
+1581,Hanna (2011),Action|Drama|Thriller
+1582,This Is Us (2013),Documentary|Music
+1583,Robin Hood (2018),Action|Adventure|Thriller
+1584,Fantasy Island (2020),Adventure|Horror
+1585,The Adventures of Tintin (2011),Animation|Action|Adventure|Family|Mystery
+1586,The Insider (1999),Biography|Drama|Thriller
+1587,Pitch Perfect 3 (2017),Comedy|Music
+1588,Parkland (2013),Drama|History|Mystery|Thriller
+1589,Rough Night (2017),Comedy|Crime|Thriller
+1590,Loving (2016),Biography|Drama|Romance
+1591,Good Boys (2019),Comedy
+1592,Rock of Ages (2012),Comedy|Drama|Musical|Romance
+1593,Mary and Max (2009),Animation|Comedy|Drama
+1594,Remember Me (2010),Drama|Romance
+1595,Fast &amp; Furious (2009),Action|Crime|Thriller
+1596,Kiss Kiss Bang Bang (2005),Action|Comedy|Crime|Mystery|Thriller
+1597,The Woman in the Window (2021),Crime|Drama|Mystery|Thriller
+1598,The Lost World: Jurassic Park (1997),Action|Adventure|Sci-Fi
+1599,Roman Holiday (1953),Comedy|Romance
+1600,Butch Cassidy and the Sundance Kid (1969),Biography|Crime|Drama|Western
+1601,Kari-gurashi no Arietti (2010),Animation|Adventure|Family|Fantasy
+1602,Mission: Impossible II (2000),Action|Adventure|Thriller
+1603,Cloudy with a Chance of Meatballs (2009),Animation|Adventure|Comedy|Family|Fantasy|Sci-Fi
+1604,Terminator Salvation (2009),Action|Adventure|Sci-Fi
+1605,Minari (2020),Drama
+1606,Sinister 2 (2015),Horror|Mystery|Thriller
+1607,The Wife (2017),Drama
+1608,Clouds of Sils Maria (2014),Drama
+1609,Rushmore (1998),Comedy|Drama
+1610,Would You Rather (2012),Horror
+1611,Vicky Cristina Barcelona (2008),Comedy|Drama|Romance
+1612,Big (1988),Comedy|Drama|Fantasy|Romance
+1613,Hannibal (2001),Crime|Drama|Thriller
+1614,American Animals (2018),Biography|Crime|Drama|Thriller
+1615,Lord of War (2005),Crime|Drama|Thriller
+1616,Dans la maison (2012),Comedy|Drama|Mystery|Thriller
+1617,Face/Off (1997),Action|Crime|Sci-Fi|Thriller
+1618,Batoru rowaiaru (2000),Adventure|Drama|Sci-Fi|Thriller
+1619,Autómata (2014),Action|Sci-Fi|Thriller
+1620,Lucky Number Slevin (2006),Crime|Drama|Mystery|Thriller
+1621,Eliza Graves (2014),Drama|Horror|Thriller
+1622,Popstar: Never Stop Never Stopping (2016),Comedy|Music
+1623,Maggie (2015),Drama|Horror
+1624,The Good Lie (2014),Biography|Drama
+1625,Panic Room (2002),Crime|Drama|Thriller
+1626,A Bronx Tale (1993),Crime|Drama|Romance
+1627,Deja Vu (2006),Action|Crime|Sci-Fi|Thriller
+1628,Admission (2013),Comedy|Drama|Romance
+1629,Masameer the Movie (2020),Animation
+1630,Wanted (2008),Action|Crime|Fantasy|Thriller
+1631,Dolor y gloria (2019),Drama
+1632,Predator (1987),Action|Adventure|Sci-Fi|Thriller
+1633,Mandariinid (2013),Drama|War
+1634,Monty Python and the Holy Grail (1975),Adventure|Comedy|Fantasy
+1635,21 (2008),Crime|Drama|History|Thriller
+1636,Man Up (2015),Comedy|Drama|Romance
+1637,Taare Zameen Par (2007),Drama|Family
+1638,"Paris, Texas (1984)",Drama
+1639,RocknRolla (2008),Action|Crime|Thriller
+1640,Alice in Wonderland (2010),Adventure|Family|Fantasy
+1641,The Hunt (2020),Action|Horror|Thriller
+1642,Mission: Impossible III (2006),Action|Adventure|Thriller
+1643,Mad Max 2 (1981),Action|Adventure|Sci-Fi|Thriller
+1644,Leave No Trace (2018),Drama
+1645,Man of Tai Chi (2013),Action|Drama
+1646,Majo no takkyûbin (1989),Animation|Adventure|Drama|Family|Fantasy
+1647,Batman Returns (1992),Action|Crime|Fantasy
+1648,The Zero Theorem (2013),Comedy|Drama|Fantasy|Mystery|Sci-Fi
+1649,Heist (2015),Action|Crime|Thriller
+1650,Project Power (2020),Action|Crime|Sci-Fi|Thriller
+1651,The Boy Next Door (2015),Horror|Thriller
+1652,Taeksi woonjunsa (2017),Action|Drama|History
+1653,Sorry to Bother You (2018),Comedy|Fantasy|Sci-Fi
+1654,Transformers: Revenge of the Fallen (2009),Action|Adventure|Sci-Fi
+1655,Coach Carter (2005),Biography|Drama|Sport
+1656,A Nightmare on Elm Street (1984),Horror
+1657,Can You Ever Forgive Me? (2018),Biography|Comedy|Crime|Drama
+1658,Den skyldige (2018),Crime|Drama|Thriller
+1659,Zoolander (2001),Comedy
+1660,Victor Frankenstein (2015),Drama|Horror|Sci-Fi|Thriller
+1661,How It Ends (2018),Action|Adventure|Drama|Mystery|Sci-Fi|Thriller
+1662,The Woman in Black 2: Angel of Death (2015),Drama|Horror|Thriller
+1663,Whiskey Tango Foxtrot (2016),Biography|Comedy|Drama|War
+1664,Cool Hand Luke (1967),Crime|Drama
+1665,The Collection (2012),Action|Horror|Thriller
+1666,Tron (2010),Action|Adventure|Fantasy|Sci-Fi
+1667,I Am Mother (2019),Drama|Horror|Sci-Fi|Thriller
+1668,12 Feet Deep (2017),Horror|Thriller
+1669,Alex Cross (2012),Action|Crime|Mystery|Thriller
+1670,War of the Worlds (2005),Adventure|Sci-Fi|Thriller
+1671,On the Waterfront (1954),Crime|Drama|Thriller
+1672,Hitch (2005),Comedy|Romance
+1673,The Day After Tomorrow (2004),Action|Adventure|Sci-Fi|Thriller
+1674,How I Live Now (2013),Romance|Sci-Fi|Thriller|War
+1675,Spider-Man 3 (2007),Action|Adventure|Sci-Fi
+1676,The Raven (2012),Crime|Mystery|Thriller
+1677,War Horse (2011),Drama|History|War
+1678,The Fugitive (1993),Action|Crime|Drama|Mystery|Thriller
+1679,Insidious: The Last Key (2018),Horror|Mystery|Thriller
+1680,Dazed and Confused (1993),Comedy
+1681,28 Weeks Later (2007),Drama|Horror|Sci-Fi
+1682,Constantine (2005),Action|Fantasy|Horror|Mystery
+1683,No Good Deed (2014),Action|Crime|Drama|Horror|Thriller
+1684,Good Bye Lenin! (2003),Comedy|Drama|Romance
+1685,Arctic (2018),Adventure|Drama|Thriller
+1686,Victoria &amp; Abdul (2017),Biography|Drama|History
+1687,13 Sins (2014),Horror|Thriller
+1688,Double Indemnity (1944),Crime|Drama|Film-Noir|Mystery|Thriller
+1689,The Silence (2019),Horror|Thriller
+1690,The Five-Year Engagement (2012),Comedy|Romance
+1691,"Roman J. Israel, Esq. (2017)",Crime|Drama|Thriller
+1692,City Lights (1931),Comedy|Drama|Romance
+1693,J. Edgar (2011),Biography|Crime|Drama|History|Romance
+1694,Ocean's Thirteen (2007),Crime|Thriller
+1695,The SpongeBob Movie: Sponge Out of Water (2015),Animation|Adventure|Comedy|Family|Fantasy
+1696,People Like Us (2012),Comedy|Drama
+1697,Peppermint (2018),Action|Crime|Drama|Thriller
+1698,Ben-Hur (2016),Action|Adventure|Drama|History
+1699,Network (1976),Drama
+1700,Endless Love (2014),Drama|Romance
+1701,Carrie (1976),Horror
+1702,You've Got Mail (1998),Comedy|Drama|Romance
+1703,First Blood (1982),Action|Adventure
+1704,99 Homes (2014),Drama
+1705,Doubt (2008),Drama|Mystery
+1706,American Honey (2016),Adventure|Drama|Romance
+1707,The Act of Killing (2012),Documentary|Crime
+1708,Chasing Mavericks (2012),Biography|Drama|Sport
+1709,Verónica (2017),Horror
+1710,Glengarry Glen Ross (1992),Crime|Drama|Mystery
+1711,The Banker (2020),Drama
+1712,The Evil Dead (1981),Horror
+1713,The Transporter Refueled (2015),Action|Adventure|Crime|Thriller
+1714,The A-Team (2010),Action|Adventure|Thriller
+1715,Phone Booth (2002),Crime|Thriller
+1716,V/H/S (2012),Horror|Thriller
+1717,CHIPS (2017),Action|Comedy|Crime
+1718,War Machine (2017),Comedy|Drama|War
+1719,Silent Hill: Revelation (2012),Horror
+1720,"Everything, Everything (2017)",Drama|Romance
+1721,Where Eagles Dare (1968),Action|Adventure|War
+1722,Red Lights (2012),Drama|Fantasy|Horror|Mystery|Thriller
+1723,"McFarland, USA (2015)",Biography|Drama|Sport
+1724,The Invention of Lying (2009),Comedy|Fantasy|Romance
+1725,Point Break (1991),Action|Crime|Thriller
+1726,The Mask (1994),Comedy|Fantasy
+1727,Tucker and Dale vs Evil (2010),Comedy|Horror
+1728,A Single Man (2009),Drama|Romance
+1729,A History of Violence (2005),Drama|Thriller
+1730,Close Encounters of the Third Kind (1977),Drama|Sci-Fi
+1731,El bar (2017),Comedy|Horror|Thriller
+1732,Modern Times (1936),Comedy|Drama|Family|Romance
+1733,The Old Man &amp; the Gun (2018),Biography|Comedy|Crime|Drama|Romance
+1734,Set It Up (2018),Comedy|Romance
+1735,The Voices (2014),Comedy|Crime|Horror|Thriller
+1736,Mean Girls (2004),Comedy
+1737,The Fifth Element (1997),Action|Adventure|Sci-Fi
+1738,Scream (1996),Horror|Mystery
+1739,The Hours (2002),Drama|Romance
+1740,The Change-Up (2011),Comedy|Fantasy
+1741,Dolemite Is My Name (2019),Biography|Comedy|Drama
+1742,Tokarev (2014),Action|Crime|Thriller
+1743,Ma (2019),Horror|Thriller
+1744,2 Fast 2 Furious (2003),Action|Crime|Thriller
+1745,Punch-Drunk Love (2002),Comedy|Drama|Romance|Thriller
+1746,The Forest (2016),Horror|Mystery|Thriller
+1747,E.T. the Extra-Terrestrial (1982),Family|Sci-Fi
+1748,Dolittle (2020),Adventure|Comedy|Family|Fantasy
+1749,ParaNorman (2012),Animation|Adventure|Comedy|Family|Fantasy
+1750,La leggenda del pianista sull'oceano (1998),Drama|Music|Romance
+1751,Alien³ (1992),Action|Horror|Sci-Fi
+1752,Step Brothers (2008),Comedy
+1753,Tower Heist (2011),Action|Comedy|Crime
+1754,The Beach (2000),Adventure|Drama|Romance|Thriller
+1755,Grave (2016),Drama|Horror
+1756,Barton Fink (1991),Comedy|Drama|Thriller
+1757,A Serious Man (2009),Comedy|Drama
+1758,Just Go with It (2011),Comedy|Romance
+1759,Song of the Sea (2014),Animation|Adventure|Drama|Family|Fantasy
+1760,The Room (2003),Drama
+1761,Kingdom of Heaven (2005),Action|Adventure|Drama|History|War
+1762,Room 237 (2012),Documentary
+1763,The Matrix Revolutions (2003),Action|Sci-Fi
+1764,Adaptation. (2002),Comedy|Drama
+1765,Run (2020),Horror|Mystery|Thriller
+1766,That&x27;s My Boy (2012),Comedy
+1767,Armageddon (1998),Action|Adventure|Sci-Fi|Thriller
+1768,Jumanji (1995),Adventure|Comedy|Family|Fantasy
+1769,The Captive (2014),Crime|Drama|Mystery|Thriller
+1770,Thanks for Sharing (2012),Comedy|Drama|Romance
+1771,Pride and Prejudice and Zombies (2016),Action|Comedy|Horror|Romance
+1772,Hard Candy (2005),Crime|Drama|Thriller
+1773,Elf (2003),Comedy|Family|Fantasy|Romance
+1774,Miracles from Heaven (2016),Biography|Drama|Family
+1775,Unsane (2018),Drama|Horror|Mystery|Thriller
+1776,The Stanford Prison Experiment (2015),Biography|Drama|History|Thriller
+1777,The Life Aquatic with Steve Zissou (2004),Action|Adventure|Comedy|Drama|Romance
+1778,When We First Met (2018),Comedy|Fantasy|Romance
+1779,A Walk to Remember (2002),Drama|Romance
+1780,Thelma &amp; Louise (1991),Adventure|Crime|Drama
+1781,The Expatriate (2012),Action|Thriller
+1782,The Iron Lady (2011),Biography|Drama
+1783,The Last King of Scotland (2006),Biography|Drama|History|Thriller
+1784,Two Mothers (2013),Drama|Romance
+1785,Munich (2005),Drama|History|Thriller
+1786,Paranormal Activity 4 (2012),Horror|Mystery|Thriller
+1787,The Glass Castle (2017),Biography|Drama
+1788,Mean Streets (1973),Crime|Drama|Thriller
+1789,Coming to America (1988),Comedy|Romance
+1790,Natural Born Killers (1994),Crime|Drama
+1791,Frankenweenie (2012),Animation|Comedy|Family|Horror|Sci-Fi
+1792,Safe (2012),Action|Crime|Thriller
+1793,Mother's Day (2016),Comedy|Drama|Romance
+1794,In Your Eyes (2014),Fantasy|Romance
+1795,The Quiet Ones (2014),Horror|Mystery|Thriller
+1796,Moulin Rouge! (2001),Drama|Musical|Romance
+1797,A.I. Artificial Intelligence (2001),Adventure|Drama|Sci-Fi
+1798,Left Behind (2014),Action|Drama|Fantasy|Mystery|Thriller
+1799,The Matrix Reloaded (2003),Action|Sci-Fi
+1800,The Great Escape (1963),Adventure|Drama|History|Thriller|War
+1801,Ain't Them Bodies Saints (2013),Crime|Drama|Romance
+1802,Breathe (2017),Biography|Drama|Romance
+1803,"Alexander and the Terrible, Horrible, No Good, Very Bad Day (2014)",Comedy|Family
+1804,Home Alone 2: Lost in New York (1992),Adventure|Comedy|Family
+1805,Nelyubov (2017),Drama
+1806,The Sound of Music (1965),Biography|Drama|Family|Musical|Romance
+1807,The Bone Collector (1999),Crime|Drama|Mystery|Thriller
+1808,The House That Jack Built (2018),Crime|Drama|Horror
+1809,Eat Pray Love (2010),Drama|Romance
+1810,My Name Is Khan (2010),Drama
+1811,Julieta (2016),Drama|Mystery|Romance
+1812,The Fast and the Furious: Tokyo Drift (2006),Action|Crime|Thriller
+1813,The Two Faces of January (2014),Romance|Thriller
+1814,Jurassic Park III (2001),Action|Adventure|Sci-Fi|Thriller
+1815,All Good Things (2010),Crime|Drama|Mystery|Romance|Thriller
+1816,Speed (1994),Action|Adventure|Crime|Thriller
+1817,You're Not You (2014),Drama
+1818,En kongelig affære (2012),Biography|Drama|History|Romance
+1819,Twilight (2008),Drama|Fantasy|Romance
+1820,"I, Robot (2004)",Action|Crime|Drama|Mystery|Sci-Fi|Thriller
+1821,Beetlejuice (1988),Comedy|Fantasy
+1822,The French Connection (1971),Action|Crime|Drama|Thriller
+1823,Extinction (2018),Action|Drama|Sci-Fi|Thriller
+1824,Truth or Dare (2018),Horror|Thriller
+1825,Miller&x27;s Crossing (1990),Crime|Drama|Thriller
+1826,Die Hard 4.0 (2007),Action|Thriller
+1827,Bad Boys II (2003),Action|Comedy|Crime|Thriller
+1828,Hooligans (2005),Crime|Drama|Sport
+1829,Night School (2018),Comedy
+1830,2012 (2009),Action|Adventure|Sci-Fi
+1831,Bernie (2011),Biography|Comedy|Crime|Drama
+1832,Sunshine (2007),Adventure|Sci-Fi|Thriller
+1833,Gokseong (2016),Horror|Mystery|Thriller
+1834,Mimi wo sumaseba (1995),Animation|Drama|Family|Music|Romance
+1835,Compliance (2012),Biography|Crime|Drama|Horror|Thriller
+1836,Submarine (2010),Comedy|Drama|Romance
+1837,The Dead Don't Die (2019),Comedy|Fantasy|Horror
+1838,The Tourist (2010),Action|Adventure|Thriller
+1839,Alpha (2018),Adventure|Drama|Family
+1840,A Street Cat Named Bob (2016),Biography|Comedy|Drama|Family
+1841,Terminator 3: Rise of the Machines (2003),Action|Sci-Fi
+1842,Kynodontas (2009),Drama|Thriller
+1843,The Rat (2019),Drama
+1844,Now Is Good (2012),Drama|Romance
+1845,Beoning (2018),Drama|Mystery
+1846,How to Train Your Dragon: The Hidden World (2019),Animation|Action|Adventure|Comedy|Family|Fantasy
+1847,Empire State (2013),Crime|Thriller
+1848,Men in Black (1997),Adventure|Comedy|Mystery|Sci-Fi
+1849,Die Hard: With a Vengeance (1995),Action|Adventure|Thriller
+1850,Låt den rätte komma in (2008),Drama|Horror|Romance
+1851,Grease (1978),Musical|Romance
+1852,iBoy (2017),Action|Crime|Sci-Fi|Thriller
+1853,The Second Best Exotic Marigold Hotel (2015),Comedy|Drama
+1854,Yi dai zong shi (2013),Action|Biography|Drama|Romance|War
+1855,Turist (2014),Comedy|Drama
+1856,Wrath of the Titans (2012),Action|Adventure|Fantasy
+1857,High-Rise (2015),Drama|Horror|Sci-Fi
+1858,The Third Man (1949),Film-Noir|Mystery|Thriller
+1859,The White Tiger (2021),Crime|Drama
+1860,Charlie and the Chocolate Factory (2005),Adventure|Comedy|Family|Fantasy|Musical
+1861,Mid90s (2018),Comedy|Drama
+1862,Event Horizon (1997),Horror|Sci-Fi|Thriller
+1863,The Birds (1963),Drama|Horror|Mystery|Romance
+1864,Shaun the Sheep Movie (2015),Animation|Adventure|Comedy|Family|Fantasy
+1865,Bacheha-Ye aseman (1997),Drama|Family
+1866,The Crow (1994),Action|Drama|Fantasy
+1867,Boyka: Undisputed IV (2016),Action|Crime|Drama|Sport|Thriller
+1868,The Taking of Pelham 123 (2009),Action|Crime|Thriller
+1869,Following (1998),Crime|Mystery|Thriller
+1870,Night Train to Lisbon (2013),Mystery|Romance|Thriller
+1871,Hotel Transylvania 3: Summer Vacation (2018),Animation|Adventure|Comedy|Family|Fantasy
+1872,Akira (1988),Animation|Drama|Sci-Fi|Thriller
+1873,The End of the Tour (2015),Biography|Drama
+1874,Lockout (2012),Action|Sci-Fi|Thriller
+1875,Icarus (2017),Documentary|Sport|Thriller
+1876,Julie &amp; Julia (2009),Biography|Drama|Romance
+1877,Total Recall (1990),Action|Sci-Fi|Thriller
+1878,National Lampoon's Christmas Vacation (1989),Comedy
+1879,Aladdin (1992),Animation|Adventure|Comedy|Family|Fantasy|Musical|Romance
+1880,All the President's Men (1976),Biography|Drama|History|Thriller
+1881,Malcolm X (1992),Biography|Drama|History|Romance
+1882,Happy Death Day 2U (2019),Drama|Horror|Mystery|Sci-Fi|Thriller
+1883,Erin Brockovich (2000),Biography|Drama
+1884,Con Air (1997),Action|Crime|Thriller
+1885,All Eyez on Me (2017),Biography|Drama|Music
+1886,Precious (2009),Drama
+1887,Strangers on a Train (1951),Crime|Film-Noir|Thriller
+1888,Metallica Through the Never (2013),Music
+1889,The Wizard of Oz (1939),Adventure|Family|Fantasy|Musical
+1890,J'ai perdu mon corps (2019),Animation|Drama
+1891,Invictus (2009),Biography|Drama|History|Sport
+1892,Friday (1995),Comedy|Drama
+1893,Absolutely Anything (2015),Comedy|Sci-Fi
+1894,Paranormal Activity: The Ghost Dimension (2015),Horror|Mystery|Thriller
+1895,Charlie Wilson's War (2007),Biography|Comedy|Drama|History
+1896,"Ich seh, Ich seh (2014)",Horror|Mystery|Thriller
+1897,Playing with Fire (2019),Comedy|Family
+1898,Magic Mike XXL (2015),Comedy|Drama|Music
+1899,Pitch Black (2000),Horror|Sci-Fi
+1900,Resident Evil: Retribution (2012),Action|Horror|Sci-Fi|Thriller
+1901,Finding Neverland (2004),Biography|Drama|Family
+1902,Master and Commander: The Far Side of the World (2003),Action|Adventure|Drama|History|War
+1903,Let Me In (2010),Drama|Fantasy|Horror|Mystery|Thriller
+1904,Ferdinand (2017),Animation|Adventure|Comedy|Family|Fantasy
+1905,Those Who Wish Me Dead (2021),Action|Drama|Thriller
+1906,Papillon (1973),Biography|Crime|Drama
+1907,Haywire (2011),Action|Drama|Thriller
+1908,Les quatre cents coups (1959),Crime|Drama
+1909,The Lazarus Effect (2015),Horror|Mystery|Sci-Fi|Thriller
+1910,M - Eine Stadt sucht einen Mörder (1931),Crime|Mystery|Thriller
+1911,Aus dem Nichts (2017),Crime|Drama|Thriller
+1912,Columbus (2017),Drama
+1913,Cube (1997),Drama|Mystery|Sci-Fi|Thriller
+1914,Gambit (2012),Comedy|Crime
+1915,Jexi (2019),Comedy
+1916,The Necessary Death of Charlie Countryman (2013),Comedy|Drama|Romance|Thriller
+1917,Tallulah (2016),Comedy|Drama|Romance
+1918,The One I Love (2014),Drama|Fantasy|Mystery|Romance|Sci-Fi|Thriller
+1919,David Brent: Life on the Road (2016),Comedy|Music
+1920,Before I Wake (2016),Drama|Fantasy|Horror|Thriller
+1921,Conviction (2010),Biography|Crime|Drama
+1922,Dances with Wolves (1990),Adventure|Drama|Western
+1923,The Rock (1996),Action|Adventure|Thriller
+1924,Das Boot (1981),Adventure|Drama|Thriller|War
+1925,The School of Rock (2003),Comedy|Music
+1926,Kung Fury (2015),Action|Comedy|Fantasy|Sci-Fi
+1927,Al final del túnel (2016),Crime|Thriller
+1928,Colombiana (2011),Action|Drama|Thriller
+1929,1408 (2007),Drama|Horror
+1930,King Kong (2005),Action|Adventure|Drama|Romance
+1931,Paul Blart: Mall Cop 2 (2015),Action|Comedy|Crime|Family
+1932,Unfinished Business (2015),Comedy|Drama
+1933,Flatliners (2017),Drama|Horror|Mystery|Sci-Fi|Thriller
+1934,"Men, Women &amp; Children (2014)",Comedy|Drama
+1935,The Salvation (2014),Drama|Western
+1936,Disturbia (2007),Crime|Drama|Mystery|Thriller
+1937,13th (2016),Documentary|Crime|History
+1938,Clueless (1995),Comedy|Romance
+1939,Secret Window (2004),Drama|Mystery|Thriller
+1940,Jumper (2008),Action|Adventure|Sci-Fi|Thriller
+1941,Togo (2019),Drama
+1942,Un prophète (2009),Crime|Drama
+1943,Lethal Weapon (1987),Action|Crime|Thriller
+1944,At Eternity's Gate (2018),Biography|Drama
+1945,Testament of Youth (2014),Biography|Drama|History|War
+1946,Shaft (2019),Action|Comedy|Crime
+1947,The Lords of Salem (2012),Horror|Thriller
+1948,"I Love You, Man (2009)",Comedy|Romance
+1949,Rescue Dawn (2006),Action|Adventure|Biography|Drama|War
+1950,Thank You for Smoking (2005),Comedy|Drama
+1951,17 Again (2009),Comedy|Drama|Fantasy
+1952,Hot Tub Time Machine 2 (2015),Comedy|Mystery|Sci-Fi
+1953,Dom Hemingway (2013),Comedy|Crime|Drama
+1954,Remember the Titans (2000),Biography|Drama|Sport
+1955,Borat: Cultural Learnings of America for Make Benefit Glorious Nation of Kazakhstan (2006),Comedy
+1956,Tenkû no shiro Rapyuta (1986),Animation|Adventure|Drama|Fantasy|Sci-Fi
+1957,Knocked Up (2007),Comedy|Drama|Romance
+1958,Enemy of the State (1998),Action|Crime|Mystery|Thriller
+1959,Like Crazy (2011),Drama|Romance
+1960,A Dangerous Method (2011),Biography|Drama|Romance|Thriller
+1961,Salmon Fishing in the Yemen (2011),Comedy|Drama|Romance
+1962,The Emoji Movie (2017),Animation|Adventure|Comedy|Family|Fantasy
+1963,October Sky (1999),Biography|Drama|Family
+1964,JFK (1991),Drama|History|Thriller
+1965,Escape from Pretoria (2020),Thriller
+1966,Wildlife (2018),Drama
+1967,Le samouraï (1967),Crime|Drama|Mystery|Thriller
+1968,Mientras duermes (2011),Drama|Horror|Thriller
+1969,Wedding Crashers (2005),Comedy|Romance
+1970,Bad Teacher (2011),Comedy|Romance
+1971,Two Night Stand (2014),Comedy|Romance
+1972,Sleepy Hollow (1999),Fantasy|Horror|Mystery
+1973,Gake no ue no Ponyo (2008),Animation|Adventure|Comedy|Family|Fantasy
+1974,Scouts Guide to the Zombie Apocalypse (2015),Action|Comedy|Horror
+1975,Jeune & jolie (2013),Drama|Romance
+1976,Bachelorette (2012),Comedy|Romance
+1977,Boyz n the Hood (1991),Crime|Drama
+1978,World Invasion: Battle Los Angeles (2011),Action|Sci-Fi
+1979,Stolen (2012),Action|Crime|Thriller
+1980,The English Patient (1996),Drama|Romance|War
+1981,Hundraåringen som klev ut genom fönstret och försvann (2013),Adventure|Comedy
+1982,Forgetting Sarah Marshall (2008),Comedy|Drama|Romance
+1983,Chung Hing sam lam (1994),Comedy|Crime|Drama|Mystery|Romance
+1984,The Blues Brothers (1980),Adventure|Comedy|Crime|Music|Musical
+1985,Män som hatar kvinnor (2009),Crime|Drama|Mystery|Thriller
+1986,The Boondock Saints (1999),Action|Crime|Thriller
+1987,Rocky II (1979),Drama|Sport
+1988,I Spit on Your Grave 2 (2013),Horror|Thriller
+1989,Young Adult (2011),Comedy|Drama
+1990,Sucker Punch (2011),Action|Adventure|Fantasy
+1991,Cop Car (2015),Crime|Thriller
+1992,No (2012),Drama
+1993,Kaguyahime no monogatari (2013),Animation|Adventure|Drama|Family|Fantasy
+1994,Bailout: The Age of Greed (2013),Action|Crime|Thriller
+1995,La tortue rouge (2016),Animation|Fantasy
+1996,25th Hour (2002),Drama
+1997,Chalard games goeng (2017),Comedy|Crime|Drama|Thriller
+1998,The Killing (1956),Crime|Drama|Film-Noir|Thriller
+1999,The Choice (2016),Drama|Romance
+2000,Shakespeare in Love (1998),Comedy|Drama|History|Romance
